@@ -1,0 +1,122 @@
+[
+ {
+  "name": "The University of Sydney",
+  "src": "/images/logos/sydney-5.webp",
+  "href": "https://www.sydney.edu.au"
+ },
+ {
+  "name": "The University of Queensland",
+  "src": "/images/logos/uq-5.webp",
+  "href": "https://study.uq.edu.au"
+ },
+ {
+  "name": "University of Western Australia",
+  "src": "/images/logos/uwa-5.webp",
+  "href": "https://www.uwa.edu.au"
+ },
+ {
+  "name": "Adelaide University",
+  "src": "/images/logos/adelaide-5.webp",
+  "href": "https://adelaideuni.edu.au"
+ },
+ {
+  "name": "University of Technology Sydney",
+  "src": "/images/logos/university-of-technology-sydney-5.webp",
+  "href": "https://www.uts.edu.au/"
+ },
+ {
+  "name": "RMIT University",
+  "src": "/images/logos/rmit-university-5.webp",
+  "href": "https://www.rmit.edu.au"
+ },
+ {
+  "name": "Macquarie University",
+  "src": "/images/logos/macquarie-university-5.webp",
+  "href": "https://www.mq.edu.au"
+ },
+ {
+  "name": "Curtin University",
+  "src": "/images/logos/curtin-university-5.webp",
+  "href": "https://www.curtin.edu.au"
+ },
+ {
+  "name": "University of Wollongong",
+  "src": "/images/logos/university-of-wollongong-5.webp",
+  "href": "https://www.uow.edu.au"
+ },
+ {
+  "name": "Deakin University",
+  "src": "/images/logos/deakin-university-5.webp",
+  "href": "https://www.deakin.edu.au/"
+ },
+ {
+  "name": "Griffith University",
+  "src": "/images/logos/griffith-university-5.webp",
+  "href": "https://www.griffith.edu.au"
+ },
+ {
+  "name": "Queensland University of Technology",
+  "src": "/images/logos/queensland-university-of-technology-5.webp",
+  "href": "https://www.qut.edu.au"
+ },
+ {
+  "name": "La Trobe University, Melbourne",
+  "src": "/images/logos/la-trobe-university-melbourne-5.webp",
+  "href": "https://www.latrobe.edu.au"
+ },
+ {
+  "name": "University of Newcastle",
+  "src": "/images/logos/university-of-newcastle-5.webp",
+  "href": "https://www.newcastle.edu.au/"
+ },
+ {
+  "name": "Swinburne University",
+  "src": "/images/logos/swinburne-university-5.webp",
+  "href": "https://www.swinburne.edu.au"
+ },
+ {
+  "name": "University of Tasmania",
+  "src": "/images/logos/university-of-tasmania-5.webp",
+  "href": "https://www.utas.edu.au"
+ },
+ {
+  "name": "Western Sydney University",
+  "src": "/images/logos/western-sydney-university-5.webp",
+  "href": "https://www.westernsydney.edu.au"
+ },
+ {
+  "name": "Flinders University",
+  "src": "/images/logos/flinders-university-5.webp",
+  "href": "https://www.flinders.edu.au/"
+ },
+ {
+  "name": "University of Southern Queensland",
+  "src": "/images/logos/university-of-southern-queensland-5.webp",
+  "href": "https://www.usq.edu.au"
+ },
+ {
+  "name": "Murdoch University",
+  "src": "/images/logos/murdoch-university-5.webp",
+  "href": "https://www.murdoch.edu.au"
+ },
+ {
+  "name": "CQ University Australia",
+  "src": "/images/logos/cq-university-australia-5.webp",
+  "href": "https://www.cqu.edu.au"
+ },
+ {
+  "name": "James Cook University \u2013 Brisbane Campus",
+  "src": "/images/logos/james-cook-university-brisbane-campus-5.webp",
+  "href": "https://www.jcu.edu.au"
+ },
+ {
+  "name": "University of Canberra",
+  "src": "/images/logos/university-of-canberra-5.webp",
+  "href": "https://www.canberra.edu.au"
+ },
+ {
+  "name": "Bond University",
+  "src": "/images/logos/bond-university-5.webp",
+  "href": "https://bond.edu.au"
+ }
+]

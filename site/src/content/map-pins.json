@@ -1,0 +1,42 @@
+{
+ "width": 240,
+ "height": 92,
+ "pins": {
+  "origin": {
+   "x": 173.5,
+   "y": 48.49742261192856
+  },
+  "australia:Brisbane": {
+   "x": 222.5,
+   "y": 72.74613391789285
+  },
+  "australia:Melbourne": {
+   "x": 217,
+   "y": 80.5403625519528
+  },
+  "australia:Perth": {
+   "x": 197.5,
+   "y": 76.2102355330306
+  },
+  "new-zealand:Auckland": {
+   "x": 236.5,
+   "y": 79.67433714816835
+  },
+  "united-kingdom:London": {
+   "x": 120,
+   "y": 12.990381056766578
+  },
+  "canada:Toronto": {
+   "x": 66.5,
+   "y": 20.784609690826528
+  },
+  "malaysia:Kuala Lumpur": {
+   "x": 188,
+   "y": 51.09549882328188
+  },
+  "singapore:Singapore": {
+   "x": 189.5,
+   "y": 51.96152422706631
+  }
+ }
+}

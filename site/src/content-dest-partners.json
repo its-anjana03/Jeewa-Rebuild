@@ -1,0 +1,129 @@
+{
+ "australia": [
+  {
+   "name": "The University of Sydney",
+   "src": "/images/logos/sydney-5.webp",
+   "href": "https://www.sydney.edu.au"
+  },
+  {
+   "name": "The University of Queensland",
+   "src": "/images/logos/uq-5.webp",
+   "href": "https://study.uq.edu.au"
+  },
+  {
+   "name": "University of Western Australia",
+   "src": "/images/logos/uwa-5.webp",
+   "href": "https://www.uwa.edu.au"
+  },
+  {
+   "name": "Adelaide University",
+   "src": "/images/logos/adelaide-5.webp",
+   "href": "https://adelaideuni.edu.au"
+  }
+ ],
+ "new-zealand": [
+  {
+   "name": "Massey University",
+   "src": "/images/logos/massey-university.webp",
+   "href": "https://www.massey.ac.nz/"
+  },
+  {
+   "name": "University of Canterbury",
+   "src": "/images/logos/university-of-canterbury.webp",
+   "href": "https://www.canterbury.ac.nz/"
+  },
+  {
+   "name": "Media Design School",
+   "src": "/images/logos/media-design-school.webp",
+   "href": "https://www.mediadesignschool.com/"
+  },
+  {
+   "name": "SAE Institute \u2013 Auckland Campus",
+   "src": "/images/logos/sae-institute-auckland-campus.webp",
+   "href": "http://www.auckland.sae.edu/"
+  }
+ ],
+ "united-kingdom": [
+  {
+   "name": "University of Leeds",
+   "src": "/images/logos/11-1.webp",
+   "href": "https://www.leedsisc.com/"
+  },
+  {
+   "name": "University of Sheffield",
+   "src": "/images/logos/15-1.webp",
+   "href": "https://usic.sheffield.ac.uk/"
+  },
+  {
+   "name": "University of Bath",
+   "src": "/images/logos/6-1.webp",
+   "href": "https://www.bathisc.com/"
+  },
+  {
+   "name": "University of Liverpool",
+   "src": "/images/logos/university-of-liverpool.webp",
+   "href": "https://www.liverpool.ac.uk/"
+  }
+ ],
+ "canada": [
+  {
+   "name": "Western University",
+   "src": "/images/logos/western-university.webp",
+   "href": "https://www.uwo.ca"
+  },
+  {
+   "name": "University of Manitoba",
+   "src": "/images/logos/university-of-manitoba.webp",
+   "href": "https://umanitoba.ca/"
+  },
+  {
+   "name": "University of New Brunswick",
+   "src": "/images/logos/university-of-new-brunswick.webp",
+   "href": "https://www.unb.ca/"
+  },
+  {
+   "name": "Memorial University of Newfoundland (MUN)",
+   "src": "/images/logos/memorial-university-of-newfoundland-mun.webp",
+   "href": "https://www.mun.ca/"
+  }
+ ],
+ "malaysia": [
+  {
+   "name": "Curtin University Malaysia",
+   "src": "/images/logos/curtin-university-malaysia.webp",
+   "href": "http://www.curtin.edu.my/"
+  },
+  {
+   "name": "Swinburne University \u2013 Sarawak Campus",
+   "src": "/images/logos/swinburne-university-sarawak-campus.webp",
+   "href": "http://www.swinburne.edu.my/"
+  },
+  {
+   "name": "UOW Malaysia",
+   "src": "/images/logos/uow-malaysia.webp",
+   "href": "http://uowmkdu.edu.my/"
+  }
+ ],
+ "singapore": [
+  {
+   "name": "Curtin University Singapore",
+   "src": "/images/logos/curtin-university-singapore.webp",
+   "href": "https://curtin.edu.sg/"
+  },
+  {
+   "name": "James Cook University \u2013 Singapore",
+   "src": "/images/logos/james-cook-university-singapore.webp",
+   "href": "https://www.jcu.edu.sg/"
+  },
+  {
+   "name": "The University of Newcastle (UoN) Singapore",
+   "src": "/images/logos/the-university-of-newcastle-uon-singapore.webp",
+   "href": "https://newcastleaustralia.edu.sg/"
+  },
+  {
+   "name": "Navitas",
+   "src": "/images/logos/3-1.webp",
+   "href": "https://www.navitas.com/"
+  }
+ ]
+}

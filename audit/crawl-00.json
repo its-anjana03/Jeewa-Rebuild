@@ -1,0 +1,2688 @@
+{
+  "contact": {
+    "url": "https://www.jeewaeducation.lk/contact",
+    "status": 200,
+    "loadMs": 4806,
+    "meta": {
+      "title": "Contact Us | Jeewa Education",
+      "description": "Visit a Jeewa Education office in Sri Lanka or Australia, or send a message — our counsellors will help with the next step.",
+      "ogImage": "https://jeewaeducation.lk/opengraph-image.jpeg?opengraph-image.34dra82ggiaig.jpeg",
+      "canonical": "https://jeewaeducation.lk/",
+      "h1count": 1,
+      "headings": [
+        "H1",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3"
+      ],
+      "imgsNoAlt": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fcontact%2Fform.jpg&w=1920&q=75"
+      ],
+      "links": [
+        "/",
+        "/",
+        "/about",
+        "/destinations",
+        "/destinations",
+        "/destinations/australia",
+        "/destinations/new-zealand",
+        "/destinations/united-kingdom",
+        "/destinations/canada",
+        "/destinations/malaysia",
+        "/destinations/singapore",
+        "/services",
+        "/ielts-pte",
+        "/events/australian-education-roadshow",
+        "/events",
+        "/contact",
+        "/online-consultancy",
+        "mailto:panadura@jeewaeducation.lk",
+        "tel:+94382243418",
+        "tel:+94768559993",
+        "mailto:battaramulla@jeewaeducation.lk",
+        "tel:+94112889232",
+        "tel:+94778449993",
+        "mailto:kandy@jeewaeducation.lk",
+        "tel:+94812221203",
+        "tel:+94765559993",
+        "mailto:matara@jeewaeducation.lk",
+        "tel:+94412229772",
+        "tel:+94765884940",
+        "mailto:brisbane@jeewaeducation.com.au",
+        "tel:+61450527737",
+        "tel:+61450527737",
+        "mailto:info@jeewaeducation.com.au",
+        "tel:+61452127737",
+        "tel:1300755667",
+        "mailto:perth@jeewaeducation.com.au",
+        "tel:+61430616737",
+        "/privacy",
+        "/",
+        "tel:+94112889232",
+        "tel:+94778449993",
+        "mailto:jaec@sltnet.lk",
+        "https://www.facebook.com/JeewaEducation",
+        "https://www.instagram.com/jeewa_education",
+        "https://www.linkedin.com/company/jeewa-education",
+        "/",
+        "/about",
+        "/destinations",
+        "/ielts-pte",
+        "/events",
+        "/contact",
+        "/services",
+        "/destinations/australia",
+        "/scholarships",
+        "https://graphocreativestudio.com.au",
+        "/privacy",
+        "/terms"
+      ],
+      "docWidth": 1440,
+      "lang": "en",
+      "jsonld": []
+    },
+    "imgs": [
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "Jeewa Education",
+        "w": 83,
+        "h": 83
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhero-2.jpg&w=1920&q=75",
+        "alt": "Students studying together in a Jeewa Education space",
+        "w": 1200,
+        "h": 801
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "",
+        "w": 96,
+        "h": 96
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "",
+        "w": 96,
+        "h": 96
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "",
+        "w": 96,
+        "h": 96
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "",
+        "w": 96,
+        "h": 96
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "",
+        "w": 96,
+        "h": 96
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "",
+        "w": 96,
+        "h": 96
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "",
+        "w": 96,
+        "h": 96
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fcontact%2Fform.jpg&w=1920&q=75",
+        "alt": "",
+        "w": 1440,
+        "h": 821
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75",
+        "alt": "Jeewa Education",
+        "w": 99,
+        "h": 99
+      }
+    ],
+    "consoleErr": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failed": [
+      "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+    ],
+    "mobile": {
+      "docWidth": 375,
+      "imgs": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhero-2.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fcontact%2Fform.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75"
+      ],
+      "smallTaps": 27,
+      "consoleErr": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed": [
+        "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+      ]
+    }
+  },
+  "destinations__malaysia": {
+    "url": "https://www.jeewaeducation.lk/destinations/malaysia",
+    "status": 200,
+    "loadMs": 4178,
+    "meta": {
+      "title": "Study Malaysia | Jeewa Education",
+      "description": "Study in Malaysia with Jeewa Education — entry requirements, partner universities, scholarships, and a free consultation.",
+      "ogImage": "https://jeewaeducation.lk/opengraph-image.jpeg?opengraph-image.34dra82ggiaig.jpeg",
+      "canonical": "https://jeewaeducation.lk/",
+      "h1count": 1,
+      "headings": [
+        "H1",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3"
+      ],
+      "imgsNoAlt": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fconfetti.png&w=1080&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fconfetti.png&w=1080&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F1.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F4.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F6.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F7.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F8.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F9.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F10.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F11.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F13.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F14.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F15.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcurtin-university-malaysia.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fswinburne-university-sarawak-campus.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fuow-malaysia.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=1920&q=75"
+      ],
+      "links": [
+        "/",
+        "/",
+        "/about",
+        "/destinations",
+        "/destinations",
+        "/destinations/australia",
+        "/destinations/new-zealand",
+        "/destinations/united-kingdom",
+        "/destinations/canada",
+        "/destinations/malaysia",
+        "/destinations/singapore",
+        "/services",
+        "/ielts-pte",
+        "/events/australian-education-roadshow",
+        "/events",
+        "/contact",
+        "/online-consultancy",
+        "/online-consultancy",
+        "#institutes",
+        "/online-consultancy",
+        "#institutes",
+        "/scholarships",
+        "http://www.curtin.edu.my/",
+        "http://www.swinburne.edu.my/",
+        "http://uowmkdu.edu.my/",
+        "/online-consultancy",
+        "/",
+        "tel:+94112889232",
+        "tel:+94778449993",
+        "mailto:jaec@sltnet.lk",
+        "https://www.facebook.com/JeewaEducation",
+        "https://www.instagram.com/jeewa_education",
+        "https://www.linkedin.com/company/jeewa-education",
+        "/",
+        "/about",
+        "/destinations",
+        "/ielts-pte",
+        "/events",
+        "/contact",
+        "/services",
+        "/destinations/australia",
+        "/scholarships",
+        "https://graphocreativestudio.com.au",
+        "/privacy",
+        "/terms"
+      ],
+      "docWidth": 1440,
+      "lang": "en",
+      "jsonld": []
+    },
+    "imgs": [
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "Jeewa Education",
+        "w": 83,
+        "h": 83
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fmalaysia.png&w=1920&q=75",
+        "alt": "Landmark in Malaysia",
+        "w": 1200,
+        "h": 799
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fabout%2Fevent-stage.png&w=640&q=75",
+        "alt": "Jeewa Education 20th anniversary celebration",
+        "w": 519,
+        "h": 346
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fabout%2Fevent-audience.png&w=640&q=75",
+        "alt": "Guests at a Jeewa Education event",
+        "w": 490,
+        "h": 326
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fconfetti.png&w=1080&q=75",
+        "alt": "",
+        "w": 1080,
+        "h": 540
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fconfetti.png&w=1080&q=75",
+        "alt": "",
+        "w": 1080,
+        "h": 540
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F1.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F2.jpg&w=640&q=75",
+        "alt": "Congratulations Shamara Perera — 10% scholarship for Master of Information Systems at University of Southern Queensland",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F4.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F6.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F7.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F8.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F9.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F10.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F11.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F13.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F14.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F15.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcurtin-university-malaysia.png&w=384&q=75",
+        "alt": "",
+        "w": 359,
+        "h": 100
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fswinburne-university-sarawak-campus.png&w=384&q=75",
+        "alt": "",
+        "w": 320,
+        "h": 159
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fuow-malaysia.png&w=384&q=75",
+        "alt": "",
+        "w": 359,
+        "h": 175
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=1920&q=75",
+        "alt": "",
+        "w": 1200,
+        "h": 684
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75",
+        "alt": "Jeewa Education",
+        "w": 99,
+        "h": 99
+      }
+    ],
+    "consoleErr": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failed": [
+      "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+    ],
+    "mobile": {
+      "docWidth": 375,
+      "imgs": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fmalaysia.png&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fabout%2Fevent-stage.png&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fabout%2Fevent-audience.png&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fconfetti.png&w=1080&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fconfetti.png&w=1080&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F1.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F2.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F4.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F6.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F7.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F8.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F9.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F10.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F11.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F13.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F14.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F15.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcurtin-university-malaysia.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fswinburne-university-sarawak-campus.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fuow-malaysia.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75"
+      ],
+      "smallTaps": 24,
+      "consoleErr": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed": [
+        "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+      ]
+    }
+  },
+  "events": {
+    "url": "https://www.jeewaeducation.lk/events",
+    "status": 200,
+    "loadMs": 4474,
+    "meta": {
+      "title": "Events | Jeewa Education",
+      "description": "Jeewa Education events — university open days, the Australian Education Roadshow, Future Voices, and pathway briefings in Sri Lanka and Australia.",
+      "ogImage": "https://jeewaeducation.lk/opengraph-image.jpeg?opengraph-image.34dra82ggiaig.jpeg",
+      "canonical": "https://jeewaeducation.lk/",
+      "h1count": 1,
+      "headings": [
+        "H1",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H3",
+        "H3",
+        "H3"
+      ],
+      "imgsNoAlt": [
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FLa-Trobe-POST-WEB.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FJVR-2026-NEW.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FUntitled-design.png&w=384&q=75"
+      ],
+      "links": [
+        "/",
+        "/",
+        "/about",
+        "/destinations",
+        "/destinations",
+        "/destinations/australia",
+        "/destinations/new-zealand",
+        "/destinations/united-kingdom",
+        "/destinations/canada",
+        "/destinations/malaysia",
+        "/destinations/singapore",
+        "/services",
+        "/ielts-pte",
+        "/events/australian-education-roadshow",
+        "/events",
+        "/contact",
+        "/online-consultancy",
+        "/events/la-trobe-open-day",
+        "/events/la-trobe-open-day",
+        "/events/la-trobe-open-day",
+        "/events/jeewa-virtual-roadshow-2026",
+        "/events/jeewa-virtual-roadshow-2026",
+        "/events/jeewa-virtual-roadshow-2026",
+        "/events/jeewa-education-roadshow-2027",
+        "/events/jeewa-education-roadshow-2027",
+        "/",
+        "tel:+94112889232",
+        "tel:+94778449993",
+        "mailto:jaec@sltnet.lk",
+        "https://www.facebook.com/JeewaEducation",
+        "https://www.instagram.com/jeewa_education",
+        "https://www.linkedin.com/company/jeewa-education",
+        "/",
+        "/about",
+        "/destinations",
+        "/ielts-pte",
+        "/events",
+        "/contact",
+        "/services",
+        "/destinations/australia",
+        "/scholarships",
+        "https://graphocreativestudio.com.au",
+        "/privacy",
+        "/terms"
+      ],
+      "docWidth": 1440,
+      "lang": "en",
+      "jsonld": []
+    },
+    "imgs": [
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "Jeewa Education",
+        "w": 83,
+        "h": 83
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FAER-1000-x-200-px-3000-x-1000-px-7-scaled.jpg&w=1920&q=75",
+        "alt": "Students at a Jeewa Education event",
+        "w": 1200,
+        "h": 399
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FLa-Trobe-POST-WEB.jpg&w=384&q=75",
+        "alt": "",
+        "w": 355,
+        "h": 283
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FJVR-2026-NEW.png&w=384&q=75",
+        "alt": "",
+        "w": 355,
+        "h": 355
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FUntitled-design.png&w=384&q=75",
+        "alt": "",
+        "w": 355,
+        "h": 283
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75",
+        "alt": "Jeewa Education",
+        "w": 99,
+        "h": 99
+      }
+    ],
+    "consoleErr": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failed": [
+      "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+    ],
+    "mobile": {
+      "docWidth": 375,
+      "imgs": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FAER-1000-x-200-px-3000-x-1000-px-7-scaled.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FLa-Trobe-POST-WEB.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FJVR-2026-NEW.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FUntitled-design.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75"
+      ],
+      "smallTaps": 31,
+      "consoleErr": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed": [
+        "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+      ]
+    }
+  },
+  "events__ecu-conversion-day": {
+    "url": "https://www.jeewaeducation.lk/events/ecu-conversion-day",
+    "status": 200,
+    "loadMs": 4386,
+    "meta": {
+      "title": "ECU Conversion Day | Jeewa Education",
+      "description": "",
+      "ogImage": "https://jeewaeducation.lk/opengraph-image.jpeg?opengraph-image.34dra82ggiaig.jpeg",
+      "canonical": "https://jeewaeducation.lk/",
+      "h1count": 1,
+      "headings": [
+        "H1",
+        "H2",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3"
+      ],
+      "imgsNoAlt": [
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=1920&q=75"
+      ],
+      "links": [
+        "/",
+        "/",
+        "/about",
+        "/destinations",
+        "/destinations",
+        "/destinations/australia",
+        "/destinations/new-zealand",
+        "/destinations/united-kingdom",
+        "/destinations/canada",
+        "/destinations/malaysia",
+        "/destinations/singapore",
+        "/services",
+        "/ielts-pte",
+        "/events/australian-education-roadshow",
+        "/events",
+        "/contact",
+        "/online-consultancy",
+        "/contact",
+        "/online-consultancy",
+        "/",
+        "tel:+94112889232",
+        "tel:+94778449993",
+        "mailto:jaec@sltnet.lk",
+        "https://www.facebook.com/JeewaEducation",
+        "https://www.instagram.com/jeewa_education",
+        "https://www.linkedin.com/company/jeewa-education",
+        "/",
+        "/about",
+        "/destinations",
+        "/ielts-pte",
+        "/events",
+        "/contact",
+        "/services",
+        "/destinations/australia",
+        "/scholarships",
+        "https://graphocreativestudio.com.au",
+        "/privacy",
+        "/terms"
+      ],
+      "docWidth": 1440,
+      "lang": "en",
+      "jsonld": []
+    },
+    "imgs": [
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "Jeewa Education",
+        "w": 83,
+        "h": 83
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FCurtin-Open-day.png&w=1920&q=75",
+        "alt": "ECU Conversion Day",
+        "w": 1200,
+        "h": 396
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FECU-Open-day.png&w=640&q=75",
+        "alt": "ECU Conversion Day",
+        "w": 632,
+        "h": 505
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=1920&q=75",
+        "alt": "",
+        "w": 1200,
+        "h": 684
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75",
+        "alt": "Jeewa Education",
+        "w": 99,
+        "h": 99
+      }
+    ],
+    "consoleErr": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failed": [
+      "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+    ],
+    "mobile": {
+      "docWidth": 375,
+      "imgs": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FCurtin-Open-day.png&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FECU-Open-day.png&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75"
+      ],
+      "smallTaps": 19,
+      "consoleErr": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed": [
+        "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+      ]
+    }
+  },
+  "events__jeewa-education-roadshow-2027": {
+    "url": "https://www.jeewaeducation.lk/events/jeewa-education-roadshow-2027",
+    "status": 200,
+    "loadMs": 4282,
+    "meta": {
+      "title": "Jeewa Education Roadshow 2027 | Jeewa Education",
+      "description": "",
+      "ogImage": "https://jeewaeducation.lk/opengraph-image.jpeg?opengraph-image.34dra82ggiaig.jpeg",
+      "canonical": "https://jeewaeducation.lk/",
+      "h1count": 1,
+      "headings": [
+        "H1",
+        "H2",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3"
+      ],
+      "imgsNoAlt": [
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=1920&q=75"
+      ],
+      "links": [
+        "/",
+        "/",
+        "/about",
+        "/destinations",
+        "/destinations",
+        "/destinations/australia",
+        "/destinations/new-zealand",
+        "/destinations/united-kingdom",
+        "/destinations/canada",
+        "/destinations/malaysia",
+        "/destinations/singapore",
+        "/services",
+        "/ielts-pte",
+        "/events/australian-education-roadshow",
+        "/events",
+        "/contact",
+        "/online-consultancy",
+        "/online-consultancy",
+        "/",
+        "tel:+94112889232",
+        "tel:+94778449993",
+        "mailto:jaec@sltnet.lk",
+        "https://www.facebook.com/JeewaEducation",
+        "https://www.instagram.com/jeewa_education",
+        "https://www.linkedin.com/company/jeewa-education",
+        "/",
+        "/about",
+        "/destinations",
+        "/ielts-pte",
+        "/events",
+        "/contact",
+        "/services",
+        "/destinations/australia",
+        "/scholarships",
+        "https://graphocreativestudio.com.au",
+        "/privacy",
+        "/terms"
+      ],
+      "docWidth": 1440,
+      "lang": "en",
+      "jsonld": []
+    },
+    "imgs": [
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "Jeewa Education",
+        "w": 83,
+        "h": 83
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FUntitled-design-1-1.png&w=1920&q=75",
+        "alt": "Jeewa Education Roadshow",
+        "w": 1200,
+        "h": 400
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FUntitled-design.png&w=640&q=75",
+        "alt": "Jeewa Education Roadshow 2027",
+        "w": 632,
+        "h": 505
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=1920&q=75",
+        "alt": "",
+        "w": 1200,
+        "h": 684
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75",
+        "alt": "Jeewa Education",
+        "w": 99,
+        "h": 99
+      }
+    ],
+    "consoleErr": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failed": [
+      "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+    ],
+    "mobile": {
+      "docWidth": 375,
+      "imgs": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FUntitled-design-1-1.png&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FUntitled-design.png&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75"
+      ],
+      "smallTaps": 19,
+      "consoleErr": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed": [
+        "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+      ]
+    }
+  },
+  "events__university-of-canberra-open-day": {
+    "url": "https://www.jeewaeducation.lk/events/university-of-canberra-open-day",
+    "status": 200,
+    "loadMs": 4239,
+    "meta": {
+      "title": "University of Canberra Open Day | Jeewa Education",
+      "description": "Walk the Bruce campus, sit in course talks, and ask admissions staff about entry, scholarships, and living in Canberra.",
+      "ogImage": "https://jeewaeducation.lk/opengraph-image.jpeg?opengraph-image.34dra82ggiaig.jpeg",
+      "canonical": "https://jeewaeducation.lk/",
+      "h1count": 1,
+      "headings": [
+        "H1",
+        "H2",
+        "H2",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3"
+      ],
+      "imgsNoAlt": [
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=1920&q=75"
+      ],
+      "links": [
+        "/",
+        "/",
+        "/about",
+        "/destinations",
+        "/destinations",
+        "/destinations/australia",
+        "/destinations/new-zealand",
+        "/destinations/united-kingdom",
+        "/destinations/canada",
+        "/destinations/malaysia",
+        "/destinations/singapore",
+        "/services",
+        "/ielts-pte",
+        "/events/australian-education-roadshow",
+        "/events",
+        "/contact",
+        "/online-consultancy",
+        "/online-consultancy",
+        "/",
+        "tel:+94112889232",
+        "tel:+94778449993",
+        "mailto:jaec@sltnet.lk",
+        "https://www.facebook.com/JeewaEducation",
+        "https://www.instagram.com/jeewa_education",
+        "https://www.linkedin.com/company/jeewa-education",
+        "/",
+        "/about",
+        "/destinations",
+        "/ielts-pte",
+        "/events",
+        "/contact",
+        "/services",
+        "/destinations/australia",
+        "/scholarships",
+        "https://graphocreativestudio.com.au",
+        "/privacy",
+        "/terms"
+      ],
+      "docWidth": 1440,
+      "lang": "en",
+      "jsonld": []
+    },
+    "imgs": [
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "Jeewa Education",
+        "w": 83,
+        "h": 83
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcanberra.jpg&w=1920&q=75",
+        "alt": "University of Canberra campus during Open Day",
+        "w": 600,
+        "h": 337
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcanberra-2.jpg&w=640&q=75",
+        "alt": "University of Canberra buildings on the Bruce campus",
+        "w": 632,
+        "h": 355
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=1920&q=75",
+        "alt": "",
+        "w": 1200,
+        "h": 684
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75",
+        "alt": "Jeewa Education",
+        "w": 99,
+        "h": 99
+      }
+    ],
+    "consoleErr": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failed": [
+      "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+    ],
+    "mobile": {
+      "docWidth": 375,
+      "imgs": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcanberra.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcanberra-2.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75"
+      ],
+      "smallTaps": 19,
+      "consoleErr": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed": [
+        "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+      ]
+    }
+  },
+  "online-consultancy": {
+    "url": "https://www.jeewaeducation.lk/online-consultancy",
+    "status": 200,
+    "loadMs": 4464,
+    "meta": {
+      "title": "Online Consultancy | Jeewa Education",
+      "description": "Book a free online consultation with a Jeewa Education counsellor — guidance on study destinations, applications, and next steps.",
+      "ogImage": "https://jeewaeducation.lk/opengraph-image.jpeg?opengraph-image.34dra82ggiaig.jpeg",
+      "canonical": "https://jeewaeducation.lk/",
+      "h1count": 1,
+      "headings": [
+        "H1",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3"
+      ],
+      "imgsNoAlt": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fonline-consultancy%2Fform.jpg&w=1920&q=75"
+      ],
+      "links": [
+        "/",
+        "/",
+        "/about",
+        "/destinations",
+        "/destinations",
+        "/destinations/australia",
+        "/destinations/new-zealand",
+        "/destinations/united-kingdom",
+        "/destinations/canada",
+        "/destinations/malaysia",
+        "/destinations/singapore",
+        "/services",
+        "/ielts-pte",
+        "/events/australian-education-roadshow",
+        "/events",
+        "/contact",
+        "/online-consultancy",
+        "/privacy",
+        "/",
+        "tel:+94112889232",
+        "tel:+94778449993",
+        "mailto:jaec@sltnet.lk",
+        "https://www.facebook.com/JeewaEducation",
+        "https://www.instagram.com/jeewa_education",
+        "https://www.linkedin.com/company/jeewa-education",
+        "/",
+        "/about",
+        "/destinations",
+        "/ielts-pte",
+        "/events",
+        "/contact",
+        "/services",
+        "/destinations/australia",
+        "/scholarships",
+        "https://graphocreativestudio.com.au",
+        "/privacy",
+        "/terms"
+      ],
+      "docWidth": 1440,
+      "lang": "en",
+      "jsonld": []
+    },
+    "imgs": [
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "Jeewa Education",
+        "w": 83,
+        "h": 83
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fconsultancy-hero.jpg&w=1920&q=75",
+        "alt": "A counsellor on a video call reviewing documents with a student",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fonline-consultancy%2Fform.jpg&w=1920&q=75",
+        "alt": "",
+        "w": 1440,
+        "h": 960
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75",
+        "alt": "Jeewa Education",
+        "w": 99,
+        "h": 99
+      }
+    ],
+    "consoleErr": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failed": [
+      "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+    ],
+    "mobile": {
+      "docWidth": 375,
+      "imgs": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fconsultancy-hero.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fonline-consultancy%2Fform.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75"
+      ],
+      "smallTaps": 20,
+      "consoleErr": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed": [
+        "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+      ]
+    }
+  },
+  "students-in-australia": {
+    "url": "https://www.jeewaeducation.lk/students-in-australia",
+    "status": 200,
+    "loadMs": 4756,
+    "meta": {
+      "title": "Students in Australia | Jeewa Education",
+      "description": "Onshore support for Jeewa students in Australia — OSHC, travel, accommodation, airport pickups, and offices in Brisbane, Melbourne, and Perth.",
+      "ogImage": "https://jeewaeducation.lk/opengraph-image.jpeg?opengraph-image.34dra82ggiaig.jpeg",
+      "canonical": "https://jeewaeducation.lk/",
+      "h1count": 1,
+      "headings": [
+        "H1",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3"
+      ],
+      "imgsNoAlt": [
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fbupa.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fflight.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fflight-logo.png&w=128&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpotensure.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpotensure-logo.png&w=128&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fstudents%2Fform.jpg&w=1920&q=75"
+      ],
+      "links": [
+        "/",
+        "/",
+        "/about",
+        "/destinations",
+        "/destinations",
+        "/destinations/australia",
+        "/destinations/new-zealand",
+        "/destinations/united-kingdom",
+        "/destinations/canada",
+        "/destinations/malaysia",
+        "/destinations/singapore",
+        "/services",
+        "/ielts-pte",
+        "/events/australian-education-roadshow",
+        "/events",
+        "/contact",
+        "/online-consultancy",
+        "#onshore-request",
+        "#onshore-request",
+        "#onshore-request",
+        "mailto:brisbane@jeewaeducation.com.au",
+        "tel:+61450527737",
+        "tel:+61450527737",
+        "mailto:info@jeewaeducation.com.au",
+        "tel:+61452127737",
+        "tel:1300755667",
+        "mailto:perth@jeewaeducation.com.au",
+        "tel:+61430616737",
+        "/privacy",
+        "/",
+        "tel:+94112889232",
+        "tel:+94778449993",
+        "mailto:jaec@sltnet.lk",
+        "https://www.facebook.com/JeewaEducation",
+        "https://www.instagram.com/jeewa_education",
+        "https://www.linkedin.com/company/jeewa-education",
+        "/",
+        "/about",
+        "/destinations",
+        "/ielts-pte",
+        "/events",
+        "/contact",
+        "/services",
+        "/destinations/australia",
+        "/scholarships",
+        "https://graphocreativestudio.com.au",
+        "/privacy",
+        "/terms"
+      ],
+      "docWidth": 1440,
+      "lang": "en",
+      "jsonld": []
+    },
+    "imgs": [
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "Jeewa Education",
+        "w": 83,
+        "h": 83
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fstudents-hero.jpg&w=1920&q=75",
+        "alt": "Sydney Harbour Bridge and city skyline at sunset",
+        "w": 1200,
+        "h": 800
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fbupa.jpg&w=640&q=75",
+        "alt": "",
+        "w": 401,
+        "h": 208
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fflight.jpg&w=640&q=75",
+        "alt": "",
+        "w": 475,
+        "h": 317
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fflight-logo.png&w=128&q=75",
+        "alt": "",
+        "w": 128,
+        "h": 128
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpotensure.jpg&w=640&q=75",
+        "alt": "",
+        "w": 475,
+        "h": 317
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpotensure-logo.png&w=128&q=75",
+        "alt": "",
+        "w": 128,
+        "h": 128
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "",
+        "w": 96,
+        "h": 96
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "",
+        "w": 96,
+        "h": 96
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "",
+        "w": 96,
+        "h": 96
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fstudents%2Fform.jpg&w=1920&q=75",
+        "alt": "",
+        "w": 1440,
+        "h": 959
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75",
+        "alt": "Jeewa Education",
+        "w": 99,
+        "h": 99
+      }
+    ],
+    "consoleErr": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failed": [
+      "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+    ],
+    "mobile": {
+      "docWidth": 375,
+      "imgs": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fstudents-hero.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fbupa.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fflight.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fflight-logo.png&w=128&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpotensure.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpotensure-logo.png&w=128&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fstudents%2Fform.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75"
+      ],
+      "smallTaps": 26,
+      "consoleErr": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed": [
+        "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+      ]
+    }
+  },
+  "about": {
+    "url": "https://www.jeewaeducation.lk/about",
+    "status": 200,
+    "loadMs": 5287,
+    "meta": {
+      "title": "About Us | Jeewa Education",
+      "description": "Learn about Jeewa Education, Sri Lanka’s pioneering Australian education consultancy, our story, partners, achievements and leadership team.",
+      "ogImage": "https://jeewaeducation.lk/opengraph-image.jpeg?opengraph-image.34dra82ggiaig.jpeg",
+      "canonical": "https://jeewaeducation.lk/",
+      "h1count": 1,
+      "headings": [
+        "H1",
+        "H2",
+        "H3",
+        "H3",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H3",
+        "H3",
+        "H3"
+      ],
+      "imgsNoAlt": [],
+      "links": [
+        "/",
+        "/",
+        "/about",
+        "/destinations",
+        "/destinations",
+        "/destinations/australia",
+        "/destinations/new-zealand",
+        "/destinations/united-kingdom",
+        "/destinations/canada",
+        "/destinations/malaysia",
+        "/destinations/singapore",
+        "/services",
+        "/ielts-pte",
+        "/events/australian-education-roadshow",
+        "/events",
+        "/contact",
+        "/online-consultancy",
+        "#story",
+        "/",
+        "tel:+94112889232",
+        "tel:+94778449993",
+        "mailto:jaec@sltnet.lk",
+        "https://www.facebook.com/JeewaEducation",
+        "https://www.instagram.com/jeewa_education",
+        "https://www.linkedin.com/company/jeewa-education",
+        "/",
+        "/about",
+        "/destinations",
+        "/ielts-pte",
+        "/events",
+        "/contact",
+        "/services",
+        "/destinations/australia",
+        "/scholarships",
+        "https://graphocreativestudio.com.au",
+        "/privacy",
+        "/terms"
+      ],
+      "docWidth": 1440,
+      "lang": "en",
+      "jsonld": []
+    },
+    "imgs": [
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "Jeewa Education",
+        "w": 83,
+        "h": 83
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FWeb-Banner-1920-x-635-px-1.png&w=1920&q=75",
+        "alt": "The Jeewa Education team",
+        "w": 1200,
+        "h": 396
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FXY_MSIJ_0093-scaled.jpg&w=640&q=75",
+        "alt": "Jeewa Australian Education Roadshow",
+        "w": 519,
+        "h": 346
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FXY_MSIJ_0039-scaled.jpg&w=640&q=75",
+        "alt": "Jeewa Australian Education Roadshow",
+        "w": 490,
+        "h": 326
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F8.jpg&w=256&q=75",
+        "alt": "Began as a sole proprietorship at Panadura",
+        "w": 220,
+        "h": 123
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F9.jpg&w=256&q=75",
+        "alt": "Began as a sole proprietorship at Panadura",
+        "w": 220,
+        "h": 123
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F10.jpg&w=256&q=75",
+        "alt": "Began as a sole proprietorship at Panadura",
+        "w": 220,
+        "h": 123
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F852516074_1919115889060925_1738027719137413158_n.jpeg&w=256&q=75",
+        "alt": "Expanded to remarkable footprints locally: Opened the Battaramulla Office",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048459_1796310474734117_7250479886917982983_n.jpeg&w=256&q=75",
+        "alt": "Battaramulla Branch became the Head Branch",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048853_1515417173689776_7636679592994772633_n.jpeg&w=256&q=75",
+        "alt": "Battaramulla Branch became the Head Branch",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048773_1428613758675609_1077111282048908838_n.jpeg&w=256&q=75",
+        "alt": "Battaramulla Branch became the Head Branch",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F850353625_1025984313832504_6636517762939446052_n.jpeg&w=256&q=75",
+        "alt": "Battaramulla Branch became the Head Branch",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853184179_1134135669022829_8316886655640154237_n.jpeg&w=256&q=75",
+        "alt": "Battaramulla Branch became the Head Branch",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048504_4580631698884141_4092012301260039677_n.jpeg&w=256&q=75",
+        "alt": "Battaramulla Branch became the Head Branch",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048633_1413500327072897_2877046503066422511_n.jpeg&w=256&q=75",
+        "alt": "Battaramulla Branch became the Head Branch",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048594_1391371706353901_6484005733841065173_n.jpeg&w=256&q=75",
+        "alt": "Battaramulla Branch became the Head Branch",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F848154794_1215458447681794_6653251251125565234_n.jpeg&w=256&q=75",
+        "alt": "Battaramulla Branch became the Head Branch",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F852948439_1113101481129215_3566317298782175625_n.jpeg&w=256&q=75",
+        "alt": "Battaramulla Branch became the Head Branch",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F852447551_1004743795987496_5509166894510573790_n.jpeg&w=3840&q=75",
+        "alt": "Battaramulla Branch became the Head Branch",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F850839159_1761623678282678_6590323156859595051_n.jpeg&w=3840&q=75",
+        "alt": "Battaramulla Branch became the Head Branch",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048984_2974891876188132_1861306653815347822_n.jpeg&w=3840&q=75",
+        "alt": "Battaramulla Branch became the Head Branch",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F23.jpg&w=256&q=75",
+        "alt": "Started Australian Onshore Operations",
+        "w": 220,
+        "h": 123
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F23.jpg&w=256&q=75",
+        "alt": "Expanded the footprint internationally, Establishment of the new Melbourne Branch",
+        "w": 220,
+        "h": 123
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F24.jpg&w=256&q=75",
+        "alt": "Expanded the footprint internationally, Establishment of the new Melbourne Branch",
+        "w": 220,
+        "h": 123
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F25.jpg&w=256&q=75",
+        "alt": "Expanded the footprint internationally, Establishment of the new Melbourne Branch",
+        "w": 220,
+        "h": 123
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F26.jpg&w=256&q=75",
+        "alt": "Expanded the footprint internationally, Establishment of the new Melbourne Branch",
+        "w": 220,
+        "h": 123
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F27.jpg&w=256&q=75",
+        "alt": "Expanded the footprint internationally, Establishment of the new Melbourne Branch",
+        "w": 220,
+        "h": 123
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Funnamed-1.webp&w=256&q=75",
+        "alt": "Established Matara Branch",
+        "w": 220,
+        "h": 123
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F20-1.jpg&w=256&q=75",
+        "alt": "Established Perth Branch",
+        "w": 220,
+        "h": 123
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F21-1.jpg&w=256&q=75",
+        "alt": "Established Perth Branch",
+        "w": 220,
+        "h": 123
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F22-1.jpg&w=256&q=75",
+        "alt": "Established Perth Branch",
+        "w": 220,
+        "h": 123
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FDSC09757-scaled.jpg&w=256&q=75",
+        "alt": "First Onshore Education and Migration Roadshow",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FDSC09763-scaled.jpg&w=256&q=75",
+        "alt": "First Onshore Education and Migration Roadshow",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FDSC09715-1-scaled.jpg&w=256&q=75",
+        "alt": "First Onshore Education and Migration Roadshow",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FDSC09717-scaled.jpg&w=256&q=75",
+        "alt": "First Onshore Education and Migration Roadshow",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FLKP03626-scaled.jpg&w=256&q=75",
+        "alt": "First Onshore Education and Migration Roadshow",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FLKP03642-1-scaled.jpg&w=256&q=75",
+        "alt": "First Onshore Education and Migration Roadshow",
+        "w": 220,
+        "h": 329
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FLKP03654-scaled.jpg&w=256&q=75",
+        "alt": "First Onshore Education and Migration Roadshow",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FLKP03341-scaled.jpg&w=256&q=75",
+        "alt": "First Onshore Education and Migration Roadshow",
+        "w": 220,
+        "h": 146
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fadelaide-1.png&w=256&q=75",
+        "alt": "Adelaide University",
+        "w": 239,
+        "h": 74
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FBond-University-8.jpg&w=256&q=75",
+        "alt": "Bond University",
+        "w": 239,
+        "h": 68
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FCharles-Darwin-University-6.jpg&w=256&q=75",
+        "alt": "Charles Darwin University",
+        "w": 239,
+        "h": 68
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FCQUniversity-Australia.jpg&w=256&q=75",
+        "alt": "CQUniversity Australia",
+        "w": 239,
+        "h": 68
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FCurtin-University-6.jpg&w=256&q=75",
+        "alt": "Curtin University",
+        "w": 239,
+        "h": 68
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FDeakin-University-8.jpg&w=256&q=75",
+        "alt": "Deakin University",
+        "w": 239,
+        "h": 68
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FFederation-University-Australia-6.jpg&w=256&q=75",
+        "alt": "Federation University Australia",
+        "w": 239,
+        "h": 68
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FFlinders-University-6.jpg&w=256&q=75",
+        "alt": "Flinders University",
+        "w": 239,
+        "h": 68
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FGriffith-University-6.jpg&w=256&q=75",
+        "alt": "Griffith University",
+        "w": 239,
+        "h": 68
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FJames-Cook-University.jpg&w=256&q=75",
+        "alt": "James Cook University",
+        "w": 239,
+        "h": 68
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FLa-Trobe-University.jpg&w=256&q=75",
+        "alt": "La Trobe University",
+        "w": 239,
+        "h": 68
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FMacquarie-University-6.jpg&w=256&q=75",
+        "alt": "Macquarie University",
+        "w": 239,
+        "h": 68
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FMurdoch-University-6.jpg&w=3840&q=75",
+        "alt": "Murdoch University",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FQueensland-University-of-Technology-6.jpg&w=3840&q=75",
+        "alt": "Queensland University of Technology",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FRMIT-University-6.jpg&w=3840&q=75",
+        "alt": "RMIT University",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FSouthern-Cross-University-6.jpg&w=3840&q=75",
+        "alt": "Southern Cross University",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fswinburne-1.png&w=3840&q=75",
+        "alt": "Swinburne University of Technology",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FThe-University-of-Newcastle.jpg&w=3840&q=75",
+        "alt": "The University of Newcastle",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fqueensland-1.png&w=3840&q=75",
+        "alt": "The University of Queensland",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FThe-University-of-Sydney.jpg&w=3840&q=75",
+        "alt": "The University of Sydney",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FThe-University-of-Western-Australia.jpg&w=3840&q=75",
+        "alt": "The University of Western Australia",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FTorrens-University-Australia-6.jpg&w=3840&q=75",
+        "alt": "Torrens University Australia",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcanberra-1.png&w=3840&q=75",
+        "alt": "University of Canberra",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FUniversity-of-Southern-Queensland-6.jpg&w=3840&q=75",
+        "alt": "University of Southern Queensland",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FUniversity-of-Tasmania-6.jpg&w=3840&q=75",
+        "alt": "University of Tasmania",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Futs-1.png&w=3840&q=75",
+        "alt": "University of Technology Sydney",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FUniversity-of-the-Sunshine-Coast-6.jpg&w=3840&q=75",
+        "alt": "University of the Sunshine Coast",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FUniversity-of-Wollongong-6.jpg&w=3840&q=75",
+        "alt": "University of Wollongong",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FVictoria-University-6.jpg&w=3840&q=75",
+        "alt": "Victoria University",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FWestern-Sydney-University-6.jpg&w=3840&q=75",
+        "alt": "Western Sydney University",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FKaplan-Business-School-6.jpg&w=3840&q=75",
+        "alt": "Kaplan Business School",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FMelbourne-Institute-of-Technology-6.jpg&w=3840&q=75",
+        "alt": "Melbourne Institute of Technology",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FNavitas-6.jpg&w=3840&q=75",
+        "alt": "Navitas",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fnawaloka-1.png&w=3840&q=75",
+        "alt": "Nawaloka College of Higher Studies",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F14-scaled.jpg&w=1920&q=75",
+        "alt": "Achievement 1",
+        "w": 1050,
+        "h": 590
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F15-2-scaled.jpg&w=1920&q=75",
+        "alt": "Achievement 2",
+        "w": 1050,
+        "h": 590
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F16-3-scaled.jpg&w=1920&q=75",
+        "alt": "Achievement 3",
+        "w": 1050,
+        "h": 590
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F17-2-scaled.jpg&w=3840&q=75",
+        "alt": "Achievement 4",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2F18-scaled.jpg&w=3840&q=75",
+        "alt": "Achievement 5",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2F19-scaled.jpg&w=3840&q=75",
+        "alt": "Achievement 6",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fsujeewa.png&w=640&q=75",
+        "alt": "Mrs. Sujeewa Fernando",
+        "w": 269,
+        "h": 202
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fkolitha.jpg&w=640&q=75",
+        "alt": "Mr. Kolitha Fernando",
+        "w": 269,
+        "h": 202
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcollin.jpg&w=640&q=75",
+        "alt": "Mr. Collin Fernando",
+        "w": 269,
+        "h": 202
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fdimuthu.jpg&w=384&q=75",
+        "alt": "Dimuthu Hewage",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Flakshani.jpg&w=384&q=75",
+        "alt": "Lakshani Aponsu",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Firusha.jpg&w=384&q=75",
+        "alt": "Irusha Perera",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fkanchana.jpg&w=384&q=75",
+        "alt": "Kanchana Fernando",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fnethmi-pathiranage.jpg&w=384&q=75",
+        "alt": "Nethmi Pathiranage",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fchamindra-fernando.jpg&w=384&q=75",
+        "alt": "Chamindra Fernando",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fkaushalya-dissanayake.jpg&w=384&q=75",
+        "alt": "Kaushalya Dissanayake",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpoornima-samarasinghe.jpg&w=384&q=75",
+        "alt": "Poornima Samarasinghe",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhansadi-pathirana.jpg&w=384&q=75",
+        "alt": "Hansadi Pathirana",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhansini-fernando.jpg&w=384&q=75",
+        "alt": "Hansini Fernando",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fnadeesha-ruwanmali.jpg&w=384&q=75",
+        "alt": "Nadeesha Ruwanmali",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fishani-batangala.jpg&w=384&q=75",
+        "alt": "Ishani Batangala",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fnavindi-pathiranage.jpg&w=384&q=75",
+        "alt": "Navindi Pathiranage",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fsanduni-eureka.jpg&w=384&q=75",
+        "alt": "Sanduni Eureka",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fnishadi-kaushalya.jpg&w=384&q=75",
+        "alt": "Nishadi Kaushalya",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fstefni-shiro.jpg&w=384&q=75",
+        "alt": "Stefni Shiro",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fashanthi-herath.jpg&w=384&q=75",
+        "alt": "Ashanthi Herath",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fravishka-gamage.jpg&w=384&q=75",
+        "alt": "Ravishka Gamage",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fchathumi-manamperi.jpg&w=384&q=75",
+        "alt": "Chathumi Manamperi",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fmalindu-chanuka.jpg&w=384&q=75",
+        "alt": "Malindu Chanuka",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fmevinu-dinithra.jpg&w=384&q=75",
+        "alt": "Mevinu Dinithra",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fdhanushka-kumarihami.jpg&w=384&q=75",
+        "alt": "Dhanushka Kumarihami",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhashini-sirimanna.jpg&w=384&q=75",
+        "alt": "Hashini Sirimanna",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FUntitled-1181-x-945-px-4.jpg&w=384&q=75",
+        "alt": "Ramani Thanuja",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fkanishka-kawindya.jpg&w=384&q=75",
+        "alt": "Kanishka Kawindya",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Ftayyib-ali.jpg&w=384&q=75",
+        "alt": "Tayyib Ali",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Frukshan-rodrigo.jpg&w=384&q=75",
+        "alt": "Rukshan Rodrigo",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fdushen-kasmika.jpg&w=384&q=75",
+        "alt": "Dushen Kasmika",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FUntitled-1181-x-945-px-3.jpg&w=384&q=75",
+        "alt": "Gayathri Peiris",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fchathumini-perera.jpg&w=384&q=75",
+        "alt": "Chathumini Perera",
+        "w": 359,
+        "h": 287
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75",
+        "alt": "Jeewa Education",
+        "w": 99,
+        "h": 99
+      }
+    ],
+    "consoleErr": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failed": [
+      "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+    ],
+    "mobile": {
+      "docWidth": 375,
+      "imgs": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FWeb-Banner-1920-x-635-px-1.png&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FXY_MSIJ_0093-scaled.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FXY_MSIJ_0039-scaled.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F8.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F9.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F10.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F852516074_1919115889060925_1738027719137413158_n.jpeg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048459_1796310474734117_7250479886917982983_n.jpeg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048853_1515417173689776_7636679592994772633_n.jpeg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048773_1428613758675609_1077111282048908838_n.jpeg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F850353625_1025984313832504_6636517762939446052_n.jpeg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853184179_1134135669022829_8316886655640154237_n.jpeg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048504_4580631698884141_4092012301260039677_n.jpeg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048633_1413500327072897_2877046503066422511_n.jpeg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048594_1391371706353901_6484005733841065173_n.jpeg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F848154794_1215458447681794_6653251251125565234_n.jpeg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F852948439_1113101481129215_3566317298782175625_n.jpeg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F852447551_1004743795987496_5509166894510573790_n.jpeg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F850839159_1761623678282678_6590323156859595051_n.jpeg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F853048984_2974891876188132_1861306653815347822_n.jpeg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F23.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F23.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F24.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F25.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F26.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F27.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Funnamed-1.webp&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F20-1.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F21-1.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F22-1.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FDSC09757-scaled.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FDSC09763-scaled.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FDSC09715-1-scaled.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FDSC09717-scaled.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FLKP03626-scaled.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FLKP03642-1-scaled.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FLKP03654-scaled.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FLKP03341-scaled.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fadelaide-1.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FBond-University-8.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FCharles-Darwin-University-6.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FCQUniversity-Australia.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FCurtin-University-6.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FDeakin-University-8.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FFederation-University-Australia-6.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FFlinders-University-6.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FGriffith-University-6.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FJames-Cook-University.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FLa-Trobe-University.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FMacquarie-University-6.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FMurdoch-University-6.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FQueensland-University-of-Technology-6.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FRMIT-University-6.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FSouthern-Cross-University-6.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fswinburne-1.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FThe-University-of-Newcastle.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fqueensland-1.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FThe-University-of-Sydney.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FThe-University-of-Western-Australia.jpg&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FTorrens-University-Australia-6.jpg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcanberra-1.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FUniversity-of-Southern-Queensland-6.jpg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FUniversity-of-Tasmania-6.jpg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Futs-1.png&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FUniversity-of-the-Sunshine-Coast-6.jpg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FUniversity-of-Wollongong-6.jpg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FVictoria-University-6.jpg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FWestern-Sydney-University-6.jpg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FKaplan-Business-School-6.jpg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FMelbourne-Institute-of-Technology-6.jpg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FNavitas-6.jpg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fnawaloka-1.png&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F14-scaled.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F15-2-scaled.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F16-3-scaled.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F17-2-scaled.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2F18-scaled.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2F19-scaled.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fsujeewa.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fkolitha.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcollin.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fdimuthu.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Flakshani.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Firusha.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fkanchana.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fnethmi-pathiranage.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fchamindra-fernando.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fkaushalya-dissanayake.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpoornima-samarasinghe.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhansadi-pathirana.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhansini-fernando.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fnadeesha-ruwanmali.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fishani-batangala.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fnavindi-pathiranage.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fsanduni-eureka.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fnishadi-kaushalya.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fstefni-shiro.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fashanthi-herath.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fravishka-gamage.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fchathumi-manamperi.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fmalindu-chanuka.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fmevinu-dinithra.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fdhanushka-kumarihami.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhashini-sirimanna.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FUntitled-1181-x-945-px-4.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fkanishka-kawindya.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Ftayyib-ali.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Frukshan-rodrigo.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fdushen-kasmika.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2FUntitled-1181-x-945-px-3.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fchathumini-perera.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75"
+      ],
+      "smallTaps": 38,
+      "consoleErr": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed": [
+        "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+      ]
+    }
+  },
+  "home": {
+    "url": "https://www.jeewaeducation.lk",
+    "status": 200,
+    "loadMs": 4419,
+    "meta": {
+      "title": "Jeewa Education | Study in Your Dream Country",
+      "description": "Award-winning international education consultancy in Sri Lanka and Australia. Study in your dream country with Jeewa Education.",
+      "ogImage": "https://jeewaeducation.lk/opengraph-image.jpeg?opengraph-image.34dra82ggiaig.jpeg",
+      "canonical": "https://jeewaeducation.lk/",
+      "h1count": 1,
+      "headings": [
+        "H1",
+        "H2",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H3",
+        "H3",
+        "H3",
+        "H2",
+        "H2",
+        "H2",
+        "H2",
+        "H3",
+        "H3",
+        "H3"
+      ],
+      "imgsNoAlt": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fhero%2Fphoto.jpg&w=1920&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fcountries%2Faustralia-hero.jpg&w=1920&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fstudents%2Fhero.jpg&w=1920&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Faustralia-5.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fnew-zealand-1-scaled.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fuk-1.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcanada-1.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fmalaysia-1.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fsingapore-1.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fbupa.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fflight.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fflight-logo.png&w=128&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpotensure.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpotensure-logo.png&w=128&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fconfetti.png&w=1080&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fconfetti.png&w=1080&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F1.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F2.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F6.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F7.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F8.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F9.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F10.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F11.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F13.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F14.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F15.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FLa-Trobe-POST-WEB.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FJVR-2026-NEW.png&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FUntitled-design.png&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=1920&q=75"
+      ],
+      "links": [
+        "/",
+        "/",
+        "/about",
+        "/destinations",
+        "/destinations",
+        "/destinations/australia",
+        "/destinations/new-zealand",
+        "/destinations/united-kingdom",
+        "/destinations/canada",
+        "/destinations/malaysia",
+        "/destinations/singapore",
+        "/services",
+        "/ielts-pte",
+        "/events/australian-education-roadshow",
+        "/events",
+        "/contact",
+        "/online-consultancy",
+        "#destinations",
+        "/destinations/australia",
+        "/destinations/new-zealand",
+        "/destinations/united-kingdom",
+        "/destinations/canada",
+        "/destinations/malaysia",
+        "/destinations/singapore",
+        "/about",
+        "tel:+94112889232",
+        "https://www.bupa.com.au/travel-insurance?gad_source=1&gad_campaignid=24093029224&gbraid=0AAAABEYMDNdvoCtnbHgioUdNkk7FlUZvF&gclid=Cj0KCQjw4orUBhCjARIsAIbF3qyo7MuLB-ncLxUa57obgxJ9SSZEJieAz7iYQmbnrH_uXP0zbPLLlpYaAsGiEALw_wcB",
+        "https://myflightzone.com.au/",
+        "/students-in-australia",
+        "/students-in-australia",
+        "/scholarships",
+        "/events/la-trobe-open-day",
+        "/events/jeewa-virtual-roadshow-2026",
+        "/events/jeewa-education-roadshow-2027",
+        "/events",
+        "/online-consultancy",
+        "/",
+        "tel:+94112889232",
+        "tel:+94778449993",
+        "mailto:jaec@sltnet.lk",
+        "https://www.facebook.com/JeewaEducation",
+        "https://www.instagram.com/jeewa_education",
+        "https://www.linkedin.com/company/jeewa-education",
+        "/",
+        "/about",
+        "/destinations",
+        "/ielts-pte",
+        "/events",
+        "/contact",
+        "/services",
+        "/destinations/australia",
+        "/scholarships",
+        "https://graphocreativestudio.com.au",
+        "/privacy",
+        "/terms"
+      ],
+      "docWidth": 1440,
+      "lang": "en",
+      "jsonld": []
+    },
+    "imgs": [
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "alt": "Jeewa Education",
+        "w": 83,
+        "h": 83
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fhero%2Fphoto.jpg&w=1920&q=75",
+        "alt": "",
+        "w": 1440,
+        "h": 629
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fcountries%2Faustralia-hero.jpg&w=1920&q=75",
+        "alt": "",
+        "w": 1440,
+        "h": 960
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fstudents%2Fhero.jpg&w=1920&q=75",
+        "alt": "",
+        "w": 1440,
+        "h": 960
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Faustralia-5.png&w=256&q=75",
+        "alt": "",
+        "w": 173,
+        "h": 115
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fnew-zealand-1-scaled.png&w=256&q=75",
+        "alt": "",
+        "w": 173,
+        "h": 230
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fuk-1.png&w=256&q=75",
+        "alt": "",
+        "w": 173,
+        "h": 100
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcanada-1.png&w=256&q=75",
+        "alt": "",
+        "w": 173,
+        "h": 129
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fmalaysia-1.png&w=256&q=75",
+        "alt": "",
+        "w": 173,
+        "h": 115
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fsingapore-1.png&w=256&q=75",
+        "alt": "",
+        "w": 173,
+        "h": 115
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F23-years.png&w=640&q=75",
+        "alt": "23 years of excellence since 2003",
+        "w": 584,
+        "h": 584
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FVisa-Grant-FB-Post-1.png&w=750&q=75",
+        "alt": "Resandu Thilakarathne",
+        "w": 720,
+        "h": 720
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FVisa-Grant-Students.jpg&w=750&q=75",
+        "alt": "Ashni Attanayake",
+        "w": 720,
+        "h": 720
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FVisa-Grant-FB-Post-2.png&w=750&q=75",
+        "alt": "Madushika Ramanayake",
+        "w": 720,
+        "h": 720
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F19.jpg&w=750&q=75",
+        "alt": "Punsara Sandali",
+        "w": 720,
+        "h": 720
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F21.jpg&w=3840&q=75",
+        "alt": "Vinuli Perera",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F17.jpg&w=3840&q=75",
+        "alt": "Jalitha Piyuman",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F20.jpg&w=3840&q=75",
+        "alt": "Darshika Wijesena",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F22.jpg&w=3840&q=75",
+        "alt": "Thiseni Sahasna",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F16.jpg&w=3840&q=75",
+        "alt": "Rahul Jayathilleke",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F18-1.jpg&w=3840&q=75",
+        "alt": "Shashen Thenuja",
+        "w": 0,
+        "h": 0
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fbupa.jpg&w=640&q=75",
+        "alt": "",
+        "w": 401,
+        "h": 208
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fflight.jpg&w=640&q=75",
+        "alt": "",
+        "w": 475,
+        "h": 317
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fflight-logo.png&w=128&q=75",
+        "alt": "",
+        "w": 128,
+        "h": 128
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpotensure.jpg&w=640&q=75",
+        "alt": "",
+        "w": 475,
+        "h": 317
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpotensure-logo.png&w=128&q=75",
+        "alt": "",
+        "w": 128,
+        "h": 128
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fconfetti.png&w=1080&q=75",
+        "alt": "",
+        "w": 1080,
+        "h": 540
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fconfetti.png&w=1080&q=75",
+        "alt": "",
+        "w": 1080,
+        "h": 540
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F1.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F2.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F4.jpg&w=640&q=75",
+        "alt": "Congratulations Savinya Sewmindhi — AUD 10,000 UWA Global Excellence Scholarship for Master of Data Science at University of Western Australia",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F6.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F7.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F8.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F9.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F10.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F11.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F13.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F14.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F15.jpg&w=640&q=75",
+        "alt": "",
+        "w": 559,
+        "h": 559
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FLa-Trobe-POST-WEB.jpg&w=640&q=75",
+        "alt": "",
+        "w": 475,
+        "h": 380
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FJVR-2026-NEW.png&w=640&q=75",
+        "alt": "",
+        "w": 475,
+        "h": 475
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FUntitled-design.png&w=640&q=75",
+        "alt": "",
+        "w": 475,
+        "h": 380
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=1920&q=75",
+        "alt": "",
+        "w": 1200,
+        "h": 684
+      },
+      {
+        "src": "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75",
+        "alt": "Jeewa Education",
+        "w": 99,
+        "h": 99
+      }
+    ],
+    "consoleErr": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ],
+    "failed": [
+      "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+    ],
+    "mobile": {
+      "docWidth": 375,
+      "imgs": [
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Fheader.png&w=96&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fhero%2Fphoto.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fcountries%2Faustralia-hero.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fstudents%2Fhero.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Faustralia-5.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fnew-zealand-1-scaled.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fuk-1.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fcanada-1.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fmalaysia-1.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fsingapore-1.png&w=256&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F23-years.png&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FVisa-Grant-FB-Post-1.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FVisa-Grant-Students.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FVisa-Grant-FB-Post-2.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F19.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F21.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F17.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F20.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F22.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F16.jpg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2F18-1.jpg&w=3840&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fbupa.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fflight.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fflight-logo.png&w=128&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpotensure.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fpotensure-logo.png&w=128&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fconfetti.png&w=1080&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fconfetti.png&w=1080&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F1.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F2.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F4.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F6.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F7.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F8.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F9.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F10.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F11.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F13.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F14.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Fscholarships%2Fgrants%2F15.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FLa-Trobe-POST-WEB.jpg&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F10%2FJVR-2026-NEW.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F11%2FUntitled-design.png&w=384&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=https%3A%2F%2Fjeewa-education-wordpress.graphocreativestudio.work%2Fwp-content%2Fuploads%2F2026%2F09%2Fhome-cta.jpg&w=640&q=75",
+        "https://www.jeewaeducation.lk/_next/image?url=%2Fimages%2Fjeewa%2Flogo%2Ffooter.png&w=128&q=75"
+      ],
+      "smallTaps": 25,
+      "consoleErr": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "failed": [
+        "404 https://www.jeewaeducation.lk/_vercel/insights/script.js"
+      ]
+    }
+  }
+}

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Style frame B · Honours Board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --board:#0C3B25;      /* logo green #027341 taken down to a painted-board depth */
+  --board-2:#104A2F;
+  --rule:#7FB79A;       /* green tint for hairlines on the board */
+  --letter:#F2F5F1;     /* lettering, neutral white tinted green */
+  --letter-2:#BFD8CA;
+  --green:#027341;
+  --red:#BF2125;
+  --purple:#583287;
+  --charcoal:#3B3939;
+  --ink:#1A1D1B;
+  --muted:#4C5751;
+  --display:"Cinzel",Georgia,serif;
+  --body:"Public Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--body);color:var(--ink);background:#fff;font-size:17px;line-height:1.6}
+::selection{background:var(--red);color:#fff}
+:focus-visible{outline:3px solid #F1C84B;outline-offset:3px}
+img{display:block;max-width:100%}
+a{color:inherit}
+
+.top{display:flex;align-items:center;gap:32px;padding:14px clamp(16px,4vw,56px);background:#fff;border-bottom:1px solid #E3E8E5}
+.top img{height:52px;width:auto}
+.top nav{display:flex;gap:28px;margin-left:auto;font-weight:600;font-size:15px}
+.top nav a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 20px -12px rgba(191,33,37,.8)}
+.btn-line{color:var(--letter);box-shadow:inset 0 0 0 1.5px var(--rule)}
+.menu{display:none}
+
+/* the board */
+.hall{background:var(--board);padding:56px clamp(16px,4vw,56px) 72px;color:var(--letter)}
+.board{max-width:1080px;margin:0 auto;position:relative;padding:56px clamp(20px,5vw,72px) 52px;
+  border:1.5px solid var(--rule);outline:1.5px solid var(--rule);outline-offset:6px;border-radius:220px 220px 6px 6px / 70px 70px 6px 6px;
+  background:linear-gradient(180deg,var(--board-2),var(--board) 60%)}
+.crest{width:84px;margin:0 auto}
+h1{font-family:var(--display);font-weight:700;text-align:center;font-size:clamp(34px,4.6vw,62px);line-height:1.08;letter-spacing:.005em;margin:26px auto 0;max-width:18ch;text-wrap:balance}
+.since{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:18px;font-family:var(--display);font-weight:600;font-size:17px;letter-spacing:.14em;color:var(--letter-2)}
+.since::before,.since::after{content:"";height:1px;width:64px;background:var(--rule)}
+.branches{text-align:center;margin-top:10px;font-size:15px;color:var(--letter-2)}
+
+.roll{margin-top:44px;border-top:1.5px solid var(--rule);border-bottom:1.5px solid var(--rule);padding:8px 0}
+.roll h2{font-family:var(--display);font-weight:700;font-size:22px;letter-spacing:.12em;text-align:center;padding:18px 0 10px}
+.roll ol{list-style:none;padding:0;columns:2;column-gap:56px}
+.roll li{break-inside:avoid;display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:4px 12px;padding:14px 0;border-bottom:1px dashed rgba(127,183,154,.45)}
+.roll li:last-child{border-bottom:0}
+.roll .name{font-family:var(--display);font-weight:600;font-size:19px;letter-spacing:.02em}
+.roll .award{font-family:var(--display);font-weight:800;font-size:19px;color:#fff;background:var(--red);border-radius:4px;padding:0 10px;line-height:1.6}
+.roll .uni{grid-column:1/-1;font-size:14.5px;color:var(--letter-2)}
+.roll .note{color:#F1C84B}
+.board-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 18px;margin-top:36px}
+.board-foot p{width:100%;text-align:center;font-size:16px;color:var(--letter-2)}
+.board-foot a.tel{color:var(--letter);font-weight:700;text-underline-offset:4px}
+.foot-note{max-width:1080px;margin:18px auto 0;font-size:13px;color:var(--letter-2);text-align:center}
+
+/* timeline section */
+.story{padding:104px clamp(16px,4vw,56px)}
+.story-grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:5fr 7fr;gap:72px}
+h2.sec{font-family:var(--display);font-weight:700;font-size:clamp(32px,3.6vw,50px);line-height:1.1;color:var(--board);text-wrap:balance}
+.story-intro p{margin-top:20px;color:var(--muted);max-width:42ch}
+.story figure{margin-top:36px}
+.story figure img{border-radius:10px;aspect-ratio:3/2;object-fit:cover;width:100%}
+.story figcaption{font-size:14px;color:var(--muted);margin-top:10px}
+.years{list-style:none;padding:0;border-top:2px solid var(--board)}
+.years li{display:grid;grid-template-columns:200px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid #D5DFD9;align-items:baseline}
+.years .y{font-family:var(--display);font-weight:700;font-size:22px;color:var(--green);letter-spacing:.03em}
+.years .e{font-size:18px;font-weight:500;line-height:1.45}
+.years li.au .y{color:var(--purple)}
+
+@media (max-width:760px){
+  body{font-size:16px}
+  .top{padding:10px 16px}
+  .top img{height:44px}
+  .top nav,.top .btn-red{display:none}
+  .menu{display:grid;place-items:center;margin-left:auto;width:48px;height:48px;border-radius:999px;border:1.5px solid #D6E0DA;background:#fff}
+  .hall{padding:24px 12px 48px}
+  .board{padding:40px 18px 36px;border-radius:120px 120px 6px 6px / 44px 44px 6px 6px;outline-offset:4px}
+  .crest{width:64px}
+  h1{font-size:31px}
+  .since{font-size:14px;gap:10px}
+  .since::before,.since::after{width:32px}
+  .roll ol{columns:1}
+  .roll .name{font-size:17px}
+  .roll .award{font-size:16px}
+  .board-foot .btn{width:100%}
+  .story{padding:72px 16px}
+  .story-grid{grid-template-columns:1fr;gap:36px}
+  .years li{grid-template-columns:1fr;gap:4px;padding:16px 0}
+  .years .y{font-size:18px}
+  .years .e{font-size:17px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="/"><img src="../../assets/brand/logo-header-trim.png" alt="Jeewa Education" width="62" height="52"></a>
+  <nav aria-label="Main">
+    <a href="/about">About</a><a href="/destinations">Destinations</a><a href="/services">Services</a><a href="/ielts-pte">IELTS &amp; PTE</a><a href="/events">Events</a><a href="/contact">Contact</a>
+  </nav>
+  <a class="btn btn-red" href="/online-consultancy">Free consultation</a>
+  <button class="menu" aria-label="Open menu"><svg width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="#1A1D1B" stroke-width="2.2" stroke-linecap="round"><path d="M1 2h20M1 8h20M1 14h20"/></svg></button>
+</header>
+
+<section class="hall">
+  <div class="board">
+    <img class="crest" src="../../assets/brand/logo-footer-trim.png" alt="" width="84" height="71">
+    <h1>The Legacy of Trust in International Education</h1>
+    <p class="since">SINCE 2003</p>
+    <p class="branches">Battaramulla · Panadura · Kandy · Matara · Brisbane · Melbourne · Perth</p>
+
+    <div class="roll">
+      <h2>SCHOLARSHIP ROLL</h2>
+      <ol>
+        <li><span class="name">Madushika Ramanayake</span><span class="award">100%</span><span class="uni">Doctor of Philosophy · Deakin University</span></li>
+        <li><span class="name">Resandu Thilakarathne</span><span class="award">100%</span><span class="uni">Bachelor of Commerce · Deakin University</span></li>
+        <li><span class="name">Ashni Attanayake</span><span class="award">50%</span><span class="uni">Bachelor of Laws · Australian Catholic University</span></li>
+        <li><span class="name">Hettiarachchige Lesandu Linal<span class="note">†</span></span><span class="award">50%</span><span class="uni">La Trobe University</span></li>
+        <li><span class="name">Savinya Sewmindhi</span><span class="award">AUD 10,000</span><span class="uni">Master of Data Science · University of Western Australia</span></li>
+        <li><span class="name">Lakshitha Nadeesh<span class="note">†</span></span><span class="award">30%</span><span class="uni">Swinburne University</span></li>
+      </ol>
+    </div>
+
+    <div class="board-foot">
+      <a class="btn btn-red" href="/online-consultancy">Book your free consultation</a>
+      <a class="btn btn-line" href="/scholarships">See all scholarships</a>
+      <p>Or call our head office in Battaramulla on <a class="tel" href="tel:+94112889232">011 288 9232</a></p>
+    </div>
+  </div>
+  <p class="foot-note">† From jeewaeducation.com.au [CONFIRM]. Other names as on jeewaeducation.lk.</p>
+</section>
+
+<section class="story" aria-labelledby="story-h">
+  <div class="story-grid">
+    <div class="story-intro">
+      <h2 class="sec" id="story-h">Our story, from Panadura to Perth</h2>
+      <p>A better life comes with good choices, chances and change. For 23 years we have stood with Sri Lankan students and their families, from the first conversation to graduation.</p>
+      <figure>
+        <img src="../../assets/original/site/about/event-stage.png" alt="Stage at the Jeewa Education 20th anniversary celebration" loading="lazy">
+        <figcaption>Jeewa Education 20th anniversary celebration</figcaption>
+      </figure>
+    </div>
+    <ol class="years">
+      <li><span class="y">December 2003</span><span class="e">Began as a sole proprietorship at Panadura</span></li>
+      <li><span class="y">22 January 2004</span><span class="e">Marked the grand opening as a Private Limited Company</span></li>
+      <li><span class="y">2006</span><span class="e">Opened the Battaramulla office</span></li>
+      <li><span class="y">2008</span><span class="e">Opened the Kandy office</span></li>
+      <li><span class="y">2010</span><span class="e">British Council IELTS partnership</span></li>
+      <li class="au"><span class="y">2015</span><span class="e">Started Australian onshore operations</span></li>
+      <li class="au"><span class="y">2018</span><span class="e">Established the Melbourne branch (January) and the Brisbane branch (August)</span></li>
+      <li><span class="y">2023</span><span class="e">Established the Matara branch</span></li>
+      <li class="au"><span class="y">2024</span><span class="e">Established the Perth branch</span></li>
+    </ol>
+  </div>
+</section>
+</body>
+</html>

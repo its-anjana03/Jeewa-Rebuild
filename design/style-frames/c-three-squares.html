@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Style frame C · Three Squares</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#027341; --green-deep:#015631;
+  --purple:#583287; --purple-deep:#45266B;
+  --red:#BF2125; --red-deep:#9C1A1E;
+  --charcoal:#3B3939;
+  --ink:#1C1B1B; --muted:#55524F;
+  --line:#E6E3E1; --soft:#F4F3F2;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"Figtree",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--body);color:var(--ink);background:#fff;font-size:17px;line-height:1.6}
+::selection{background:var(--purple);color:#fff}
+:focus-visible{outline:3px solid var(--purple);outline-offset:3px}
+img{display:block;max-width:100%}
+a{color:inherit}
+
+.top{display:flex;align-items:center;gap:32px;padding:14px clamp(16px,4vw,56px)}
+.top img{height:52px;width:auto}
+.top nav{display:flex;gap:28px;margin-left:auto;font-family:var(--display);font-weight:700;font-size:15.5px}
+.top nav a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:12px;font-family:var(--display);font-weight:700;font-size:16.5px;text-decoration:none;border:0;cursor:pointer}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-white{background:#fff;color:var(--red-deep);box-shadow:0 10px 24px -12px rgba(0,0,0,.45)}
+.menu{display:none}
+
+/* hero: the three squares of the mark, at page scale */
+.hero{position:relative;max-width:1440px;margin:0 auto;height:760px;padding:0 clamp(16px,4vw,56px)}
+.sq{position:absolute;border-radius:6px}
+.sq-green{left:56px;top:28px;width:min(760px,54%);height:560px;background:var(--green);color:#fff;padding:56px 60px;display:flex;flex-direction:column;justify-content:space-between}
+.sq-purple{left:calc(min(760px,54%) - 40px);top:110px;width:430px;height:470px;background:var(--purple);padding:16px;display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.sq-red{right:56px;top:300px;width:420px;height:420px;background:var(--red);color:#fff;padding:36px 36px 32px;box-shadow:0 30px 60px -30px rgba(91,10,12,.55)}
+h1{font-family:var(--display);font-weight:800;font-size:clamp(46px,5.4vw,80px);line-height:.98;letter-spacing:-.035em;max-width:9.5ch;font-variation-settings:"opsz" 96}
+.hero-sub{font-size:19px;max-width:30ch;color:#DDEFE5}
+.hero-sub b{color:#fff}
+.sq-purple img{width:100%;height:calc(100% - 68px);object-fit:cover;object-position:50% 20%;border-radius:3px}
+.sq-purple figcaption{color:#fff;font-size:14.5px;line-height:1.35;padding:0 4px 12px;max-width:250px}
+.sq-purple figcaption b{font-family:var(--display);font-size:16px}
+.sq-red h2{font-family:var(--display);font-weight:800;font-size:30px;line-height:1.05;letter-spacing:-.02em}
+.sq-red p.s{color:#FBE3E3;font-size:16px;margin-top:8px}
+.sq-red form{display:grid;gap:10px;margin-top:20px}
+.sq-red label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.select{appearance:none;width:100%;min-height:50px;border-radius:10px;border:1.5px solid rgba(255,255,255,.55);background:rgba(255,255,255,.08) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23fff' stroke-width='2.2'/%3E%3C/svg%3E") no-repeat right 14px center;padding:0 40px 0 14px;font:inherit;color:#fff}
+.select option{color:#1C1B1B}
+.sq-red .btn{margin-top:4px}
+.sq-red .tel{display:block;text-align:center;font-size:14.5px;margin-top:12px;color:#FBE3E3}
+.sq-red .tel a{color:#fff;font-weight:700;text-underline-offset:3px}
+.orbit{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.dots{position:absolute;right:120px;top:40px;display:flex;gap:14px;align-items:flex-end}
+.dots i{display:block;border-radius:50%}
+
+/* proof bento */
+.proof{padding:72px clamp(16px,4vw,56px) 112px;max-width:1440px;margin:0 auto}
+.proof h2{font-family:var(--display);font-weight:800;font-size:clamp(36px,4.4vw,60px);line-height:1;letter-spacing:-.03em;max-width:14ch}
+.proof-head{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:36px}
+.proof-head p{max-width:44ch;color:var(--muted)}
+.bento{display:grid;grid-template-columns:1.3fr 1.3fr 1fr 1fr;grid-template-rows:300px 260px;gap:14px}
+.tile{border-radius:6px;overflow:hidden;position:relative}
+.t-photo{grid-column:1/3;grid-row:1/3}
+.t-photo img{width:100%;height:100%;object-fit:cover;transform:scale(1.14);transform-origin:50% 0}
+.t-photo .over{position:absolute;inset:auto 0 0 0;padding:28px;background:linear-gradient(transparent,rgba(16,12,20,.82) 55%);color:#fff;display:flex;gap:40px;align-items:end}
+.num{font-family:var(--display);font-weight:800;font-size:64px;line-height:.9;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.lbl{font-size:16px;margin-top:6px}
+.t-photo .cap{margin-left:auto;font-size:13.5px;opacity:.85;max-width:22ch;text-align:right}
+.t-green{background:var(--green);color:#fff;padding:26px}
+.t-purple{background:var(--purple);color:#fff;padding:26px}
+.t-green .lbl,.t-purple .lbl{color:rgba(255,255,255,.85)}
+.t-purple ul{list-style:none;padding:0;margin-top:14px;font-size:15px;line-height:1.5}
+.t-purple ul b{font-family:var(--display)}
+.t-logos{grid-column:3/5;background:var(--soft);padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+.t-logos .row{display:flex;gap:12px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.t-logos .row img{width:92px;height:92px;flex:none;border-radius:6px;background:#fff;object-fit:contain;padding:6px;box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.t-logos .top-line{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.t-logos .num{color:var(--ink)}
+.t-logos a{font-family:var(--display);font-weight:700;color:var(--green);text-underline-offset:4px}
+
+@media (max-width:760px){
+  body{font-size:16px}
+  .top{padding:10px 16px}
+  .top img{height:44px}
+  .top nav,.top .btn-ink{display:none}
+  .menu{display:grid;place-items:center;margin-left:auto;width:48px;height:48px;border-radius:12px;border:1.5px solid var(--line);background:#fff}
+  .hero{height:auto;padding:8px 16px 24px;display:flex;flex-direction:column}
+  .sq{position:relative;left:auto;right:auto;top:auto;width:auto;height:auto}
+  .sq-green{padding:32px 24px 36px;gap:28px;margin-right:28px}
+  h1{font-size:44px}
+  .hero-sub{font-size:17px}
+  .sq-purple{margin:-28px 0 0 44px;padding:10px}
+  .sq-purple img{height:300px}
+  .sq-red{margin:-28px 12px 0 0;padding:28px 22px 24px}
+  .sq-red h2{font-size:26px}
+  .orbit,.dots{display:none}
+  .proof{padding:56px 16px 72px}
+  .proof-head{flex-direction:column;align-items:flex-start;gap:12px;margin-bottom:24px}
+  .bento{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:10px}
+  .t-photo{grid-column:1/-1;grid-row:auto;height:360px}
+  .t-photo .over{flex-wrap:wrap;gap:20px;padding:20px}
+  .t-photo .cap{display:none}
+  .num{font-size:48px}
+  .t-green,.t-purple{padding:20px}
+  .t-logos{grid-column:1/-1;gap:18px;padding:20px}
+  .t-logos .row img{width:76px;height:76px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="/"><img src="../../assets/brand/logo-header-trim.png" alt="Jeewa Education" width="62" height="52"></a>
+  <nav aria-label="Main">
+    <a href="/about">About</a><a href="/destinations">Destinations</a><a href="/services">Services</a><a href="/ielts-pte">IELTS &amp; PTE</a><a href="/events">Events</a><a href="/contact">Contact</a>
+  </nav>
+  <a class="btn btn-ink" href="/online-consultancy">Free consultation</a>
+  <button class="menu" aria-label="Open menu"><svg width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="#1C1B1B" stroke-width="2.2" stroke-linecap="round"><path d="M1 2h20M1 8h20M1 14h20"/></svg></button>
+</header>
+
+<section class="hero">
+  <svg class="orbit" viewBox="0 0 1440 760" preserveAspectRatio="none" aria-hidden="true">
+    <defs><linearGradient id="og" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#BF2125"/><stop offset=".45" stop-color="#583287"/><stop offset="1" stop-color="#027341"/></linearGradient></defs>
+    <path d="M40 520 C 120 760, 900 800, 1250 560 S 1420 110, 1200 60" fill="none" stroke="url(#og)" stroke-width="5" stroke-linecap="round"/>
+  </svg>
+  <div class="dots" aria-hidden="true"><i style="width:30px;height:30px;background:var(--red)"></i><i style="width:24px;height:24px;background:var(--green)"></i><i style="width:20px;height:20px;background:var(--purple)"></i></div>
+
+  <div class="sq sq-green">
+    <h1>Study in your dream country with Jeewa Education</h1>
+    <p class="hero-sub"><b>23 years of excellence since 2003.</b> Four offices in Sri Lanka, three of our own in Australia.</p>
+  </div>
+  <figure class="sq sq-purple">
+    <img src="../../assets/original/wp/2026/09/17.jpg" alt="Jalitha Piyuman with his visa documents at Jeewa Education">
+    <figcaption><b>Jalitha Piyuman</b> · Bachelor of Engineering (Honours), Curtin University.</figcaption>
+  </figure>
+  <div class="sq sq-red">
+    <h2>Book your free consultation</h2>
+    <p class="s">A Jeewa counsellor will contact you with the most useful next step.</p>
+    <form onsubmit="return false">
+      <label for="d">Destination</label>
+      <select id="d" class="select"><option>Australia</option><option>New Zealand</option><option>United Kingdom</option><option>Canada</option><option>Malaysia</option><option>Singapore</option></select>
+      <label for="l">Study level</label>
+      <select id="l" class="select"><option>Undergraduate</option><option>Postgraduate</option><option>Other</option></select>
+      <button class="btn btn-white" type="submit">Continue to booking</button>
+    </form>
+    <span class="tel">or call <a href="tel:+94112889232">011 288 9232</a></span>
+  </div>
+</section>
+
+<section class="proof" aria-labelledby="proof-h">
+  <div class="proof-head">
+    <h2 id="proof-h">Where ambition meets opportunity</h2>
+    <p>Jeewa Education is an award-winning international education consultancy in Sri Lanka and Australia, guiding families from the first question to life on campus.</p>
+  </div>
+  <div class="bento">
+    <div class="tile t-photo">
+      <img src="../../assets/original/wp/2026/09/XY_MSIJ_0039-scaled.jpg" alt="Families at the Jeewa Australian Education Roadshow" loading="lazy">
+      <div class="over">
+        <div><div class="num">8000+</div><div class="lbl">Students</div></div>
+        <div><div class="num">6000+</div><div class="lbl">Alumni</div></div>
+        <span class="cap">Jeewa Australian Education Roadshow</span>
+      </div>
+    </div>
+    <div class="tile t-green"><div class="num">23</div><div class="lbl">years since we began in Panadura, December 2003</div></div>
+    <div class="tile t-purple"><div class="num">7</div><div class="lbl">branches</div>
+      <ul><li><b>Sri Lanka</b> Battaramulla, Panadura, Kandy, Matara</li><li><b>Australia</b> Brisbane, Melbourne, Perth</li></ul></div>
+    <div class="tile t-logos">
+      <div class="top-line"><div><div class="num">60+</div><div class="lbl">universities</div></div><a href="/destinations">See partner universities</a></div>
+      <div class="row">
+        <img src="../../assets/original/wp/2026/09/sydney-6.jpg" alt="The University of Sydney">
+        <img src="../../assets/original/wp/2026/09/queensland.jpg" alt="The University of Queensland">
+        <img src="../../assets/original/wp/2026/09/western-australia.jpg" alt="The University of Western Australia">
+        <img src="../../assets/original/wp/2026/09/canberra-3.jpg" alt="University of Canberra">
+        <img src="../../assets/original/wp/2026/09/charles-darwin.jpg" alt="Charles Darwin University">
+        <img src="../../assets/original/wp/2026/09/southern-cross.jpg" alt="Southern Cross University">
+        <img src="../../assets/original/wp/2026/09/western-sydney.jpg" alt="Western Sydney University">
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+</html>
