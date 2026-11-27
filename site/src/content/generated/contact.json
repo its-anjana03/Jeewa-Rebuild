@@ -1,0 +1,19 @@
+{
+ "heroImage": "/images/heroes/form.webp",
+ "maps": {
+  "Panadura": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253484.42297651648!2d79.76009755552039!3d6.927119725087828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae2461797435535%3A0x56f773b6cf4d2ee8!2sJeewa%20Education%20Panadura!5e0!3m2!1sen!2slk!4v1788882366026!5m2!1sen!2slk",
+  "Battaramulla": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d652920.3569216148!2d79.86563784811526!3d6.923856991208247!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae259f9227cf653%3A0x571f0ccea19e66c5!2sJeewa%20Education%20-%20The%20Leader%20in%20Australian%20Education!5e0!3m2!1sen!2slk!4v1788882336917!5m2!1sen!2slk",
+  "Kandy": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.6625064935724!2d80.61684891096176!3d7.279188013889545!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae368bfe7739ce5%3A0xbf283f8006d66d8!2sJeewa%20Education%20Kandy!5e0!3m2!1sen!2slk!4v1788882390336!5m2!1sen!2slk",
+  "Matara": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2404.6885216952087!2d80.53363229725663!3d5.949535952089189!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae13f3e9a0f839f%3A0xff8822e0f10e9243!2sJeewa%20Education%20(Matara%20Branch)!5e0!3m2!1sen!2slk!4v1788882444818!5m2!1sen!2slk",
+  "Brisbane": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3540.1849456447426!2d153.02221761151932!3d-27.463501016344278!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6b915b3bc0d31ff1%3A0x4774b4e97bb93c7!2sJeewa%20Education%20Brisbane!5e0!3m2!1sen!2slk!4v1788882584762!5m2!1sen!2slk",
+  "Melbourne": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3151.9021771629073!2d144.9601962119426!3d-37.815760234036!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642b4eb982235%3A0x570ce7f384ecc3d7!2sJeewa%20Education%20Melbourne!5e0!3m2!1sen!2slk!4v1788882459554!5m2!1sen!2slk",
+  "Perth": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3385.0777403056013!2d115.86460571169029!3d-31.958787622574118!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2a32bba80fd1258b%3A0xf1c634398872e983!2sJeewa%20Education%20Perth!5e0!3m2!1sen!2slk!4v1788882517737!5m2!1sen!2slk"
+ },
+ "nearbyOffices": [
+  "Panadura",
+  "Battaramulla",
+  "Kandy",
+  "Matara"
+ ],
+ "consultImage": "/images/heroes/form.webp"
+}

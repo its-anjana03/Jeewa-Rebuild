@@ -49,6 +49,23 @@ Images live in `site/public/images/` (optimised WebP).
 - **The 498 original images (160 MB).** `assets/SOURCES.md` lists every source URL, and `tools/images.py` downloads them again. The round 1 style frames in `design/style-frames/*.html` point to those originals, so they render without images until the originals are downloaded.
 - **Full-page "before" screenshots and screen recordings.**
 
+## Deploy (for example on Vercel)
+
+1. Import this GitHub repository in Vercel and set **Root Directory** to `site`.
+2. Leave the other settings at their defaults (framework: Next.js) and deploy. You get a private preview URL to share with management.
+3. Only when management approves the launch, set these environment variables on the production deployment:
+   - `NEXT_PUBLIC_SITE_INDEXABLE=true` lets Google index the site. Without it, every page is marked "noindex" and robots.txt blocks crawling.
+   - Optional analytics IDs: `NEXT_PUBLIC_GA4_ID`, `NEXT_PUBLIC_GTM_ID`, `NEXT_PUBLIC_META_PIXEL_ID`. They load only after a visitor accepts cookies.
+4. Point `www.jeewaeducation.lk` at the deployment. The URLs match the current site, so no redirects are needed.
+
+Any Node.js host also works: `npm run build`, then `npm start`.
+
+## Update content from the live site
+
+`tools/build-site-data.py` regenerates `site/src/content/generated/*.json` and the images from a fresh capture of jeewaeducation.lk (see the script header). Hand-edited content lives in `site/src/content/site.ts`.
+
 ## Status
 
-See `design/home/README.md` for the latest QA results, and `audit/issues.md` §C for facts waiting on management.
+- **Full site built:** all 33 pages of jeewaeducation.lk. See `design/site-build.md` for the page list, QA results, new copy awaiting approval and open items.
+- **Home page:** design notes in `design/home/README.md`.
+- **Facts awaiting management:** `audit/issues.md` §C.

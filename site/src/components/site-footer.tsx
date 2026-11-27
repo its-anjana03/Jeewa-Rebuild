@@ -68,7 +68,7 @@ function OfficeList({ title, list }: { title: string; list: typeof offices.sriLa
   return (
     <div>
       <h3 className="font-display text-[15px] font-bold text-white/60">{title}</h3>
-      <ul className="mt-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+      <ul className="mt-4 grid gap-6 sm:grid-cols-2 lg:grid-cols-1 2xl:grid-cols-2">
         {list.map((o) => (
           <li key={o.name} className="text-[14.5px] leading-relaxed">
             <p className="font-display text-[16px] font-bold text-white">

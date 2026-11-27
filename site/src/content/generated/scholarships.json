@@ -1,0 +1,45 @@
+{
+ "heroImage": "/images/heroes/hero.webp",
+ "programs": [
+  {
+   "title": "Academic Excellence",
+   "university": "Southern Cross University",
+   "image": "/images/logos/southern-cross.webp"
+  },
+  {
+   "title": "Valued Up to 50%",
+   "university": "Western Sydney University",
+   "image": "/images/logos/western-sydney.webp"
+  },
+  {
+   "title": "Merit Scholarship",
+   "university": "University of Canberra",
+   "image": "/images/logos/canberra-3.webp"
+  },
+  {
+   "title": "ANU Scholarships",
+   "university": "Australian National University",
+   "image": "/images/logos/anu.webp"
+  },
+  {
+   "title": "Up to 30% -50% Scholarships",
+   "university": "Charles Darwin University",
+   "image": "/images/logos/charles-darwin.webp"
+  },
+  {
+   "title": "International Scholarships",
+   "university": "The University of Sydney",
+   "image": "/images/logos/sydney-6.webp"
+  },
+  {
+   "title": "Up to 50% Global Excellence",
+   "university": "University of Western Australia",
+   "image": "/images/logos/western-australia.webp"
+  },
+  {
+   "title": "Up to 50% Global Excellence",
+   "university": "The University of Queensland",
+   "image": "/images/logos/queensland.webp"
+  }
+ ]
+}

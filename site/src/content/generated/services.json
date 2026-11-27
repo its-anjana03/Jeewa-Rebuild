@@ -1,0 +1,66 @@
+{
+ "heroImage": "/images/heroes/hero-1.webp",
+ "intro": "From counselling to admissions, Jeewa provides seamless support designed around your goals. Our team ensures clarity, accuracy, and care, helping you navigate options easily and make informed decisions for your future.",
+ "services": [
+  {
+   "title": "Study Planning",
+   "body": "Profile assessment, academic mapping, and course comparison.",
+   "iconName": "book-open"
+  },
+  {
+   "title": "Application Support",
+   "body": "Checklist compilation, document review, and direct university portal submission.",
+   "iconName": "file-text"
+  },
+  {
+   "title": "Visa Document Support",
+   "body": "Assistance with financial proof, statement of purpose, and filing requirements.",
+   "iconName": "stamp"
+  },
+  {
+   "title": "Scholarship Guidance",
+   "body": "Identify merit and university awards that fit your profile, budget, and destination.",
+   "iconName": "graduation-cap"
+  },
+  {
+   "title": "Onshore Student Care",
+   "body": "Airport pickup, accommodation help, and ongoing support from our Australian offices.",
+   "iconName": "globe"
+  }
+ ],
+ "faqs": [
+  {
+   "question": "What services does Jeewa offer?",
+   "answer": "We provide counselling, admissions support, visa guidance, and study-destination advice."
+  },
+  {
+   "question": "Do you help with university applications?",
+   "answer": "Yes. We compile document checklists, review applications, and submit them through university portals."
+  },
+  {
+   "question": "Can Jeewa guide me on choosing a country?",
+   "answer": "Yes. We compare destinations, courses, institutions and intakes against your goals, budget and timeline."
+  },
+  {
+   "question": "Do you support students after they arrive overseas?",
+   "answer": "Yes. Our onshore teams in Brisbane, Melbourne and Perth continue as a familiar point of contact after you land."
+  },
+  {
+   "question": "Is your counselling service free?",
+   "answer": "Yes. Book a free consultation and a Jeewa counsellor will contact you with the most useful next step."
+  }
+ ],
+ "faqImage": "/images/heroes/faq.webp",
+ "awards": {
+  "Resandu Thilakarathne": "100% Scholarship",
+  "Ashni Attanayake": "50% Scholarship",
+  "Madushika Ramanayake": "100% Scholarship",
+  "Punsara Sandali": "AUD $12,500, Curtin Global Future Leaders Scholarship",
+  "Vinuli Perera": "25% Go Beyond Excellence Scholarship",
+  "Jalitha Piyuman": "Curtin Global Future Leaders Scholarship",
+  "Darshika Wijesena": "25% Adelaide Emerging Leaders Award",
+  "Thiseni Sahasna": "",
+  "Rahul Jayathilleke": "20% Scholarship",
+  "Shashen Thenuja": ""
+ }
+}

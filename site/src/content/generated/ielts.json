@@ -1,0 +1,183 @@
+{
+ "heroImage": "/images/heroes/D-_LEVEL-UP-ENGLISH-WITH-JEEWA-WEB-TOP-WIDE.webp",
+ "lead": "Achieved required band scores with classes tailored for Sri Lankan students",
+ "paragraphs": [
+  "The importance of the English language in both academic and professional realms cannot be overstated. In today’s globalized world, English has become the lingua franca of communication and is considered a vital skill for individuals seeking success in their academic and professional pursuits.",
+  "In terms of academia, proficiency in English opens doors to a wealth of knowledge and opportunities. Most academic research papers, journals, and textbooks are predominantly written in English. By mastering the language, students can access a vast array of resources and stay updated with the latest developments in their field of study.",
+  "Furthermore, many universities require applicants to demonstrate a certain level of proficiency in English through standardized tests like TOEFL or IELTS. This requirement ensures that students can effectively communicate and participate in classroom discussions with their peers from different linguistic backgrounds.",
+  "Moving on to the professional sphere, fluency in English is highly valued by employers across various industries. It enables individuals to effectively communicate with colleagues, clients, and stakeholders from around the world. Whether it’s writing emails or delivering presentations, being able to articulate ideas clearly and confidently in English can significantly enhance one’s professional reputation.",
+  "Moreover, many multinational companies operate globally with English as their primary language for internal communication. Therefore, job seekers who possess strong English skills have a competitive edge over others when it comes to securing lucrative job opportunities or advancing within their careers.",
+  "In conclusion, mastering the English language plays an integral role both academically and professionally. It opens doors to knowledge acquisition, facilitates effective communication across borders, and enhances career prospects. As such, investing time and effort into improving one’s proficiency in English is a wise decision that can yield numerous benefits throughout one’s academic life and professional journey."
+ ],
+ "sideImage": "/images/ielts/LEVEL-UP-ENGLISH-WITH-JEEWA-WEB.webp",
+ "schedule": "/images/ielts/ielts-class-schedule.webp",
+ "prep": [
+  {
+   "name": "IELTS Prep",
+   "text": "General & Academic modules. Focus on writing structure and speaking fluency",
+   "href": "https://www.britishcouncil.lk/exam/ielts/prepare",
+   "image": "/images/ielts/ChatGPT-Image-Oct-7-2026-04_03_14-PM.webp"
+  },
+  {
+   "name": "PTE Academic",
+   "text": "Computer-based strategy training, mock testing software, and task timing",
+   "href": "https://www.pearsonpte.com/preparation",
+   "image": "/images/ielts/ChatGPT-Image-Oct-7-2026-04_02_59-PM.webp"
+  }
+ ],
+ "requirements": [
+  {
+   "id": "australia",
+   "name": "Australia",
+   "items": [
+    {
+     "title": "IELTS & PTE Minimum Scores",
+     "body": "IELTS 6.0 or PTE Academic 47.\nWith at least 10 weeks of ELICOS / eligible Foundation or Pathway: IELTS 5.5 or PTE 39.\nWith at least 20 weeks of ELICOS: IELTS 5.0 or PTE 31."
+    },
+    {
+     "title": "English Language Evidence Exemptions",
+     "body": "English test evidence may not be required for eligible passport holders from the UK, USA, Canada, New Zealand or Republic of Ireland; Foreign Affairs or Defence-sponsored students; Secondary Exchange students; students in eligible school, standalone ELICOS, non-English-medium or postgraduate research courses; or applicants who meet specified prior study-in-English requirements."
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "name": "Canada",
+   "items": [
+    {
+     "title": "High school English",
+     "body": "Grade C equivalent, or 60% in English."
+    },
+    {
+     "title": "IELTS",
+     "body": "Overall band score of 6.0, with no band less than 5.5."
+    }
+   ]
+  },
+  {
+   "id": "united-kingdom",
+   "name": "United Kingdom",
+   "items": [
+    {
+     "title": "GCSE / GCE O‑level English",
+     "body": "Grade C / 4 or above in English."
+    },
+    {
+     "title": "IELTS",
+     "body": "Overall band score of 6.0, with no band less than 5.5."
+    }
+   ]
+  },
+  {
+   "id": "singapore",
+   "name": "Singapore",
+   "items": [
+    {
+     "title": "GCE O‑level English",
+     "body": "Grade C6 or above in English."
+    },
+    {
+     "title": "IELTS",
+     "body": "Overall band score of 6.0."
+    }
+   ]
+  },
+  {
+   "id": "new-zealand",
+   "name": "New Zealand",
+   "items": [
+    {
+     "title": "NCEA / GCE O‑level English",
+     "body": "Grade C or above in English."
+    },
+    {
+     "title": "IELTS",
+     "body": "Overall band score of 6.0, with no band less than 5.5."
+    }
+   ]
+  },
+  {
+   "id": "malaysia",
+   "name": "Malaysia",
+   "items": [
+    {
+     "title": "SPM / GCE O‑level English",
+     "body": "Grade C or above in English."
+    },
+    {
+     "title": "IELTS",
+     "body": "Overall band score of 5.5, with no band less than 5.0."
+    }
+   ]
+  }
+ ],
+ "comparison": [
+  {
+   "feature": "Format",
+   "ielts": "Paper, or computer-delivered options",
+   "pte": "100% computer-based test"
+  },
+  {
+   "feature": "Duration",
+   "ielts": "4 Weeks / 8 Weeks",
+   "pte": "4 Weeks / 8 Weeks"
+  },
+  {
+   "feature": "Mode",
+   "ielts": "In-person (Kandy / Battaramulla) or online",
+   "pte": "In-person or online"
+  },
+  {
+   "feature": "Best for",
+   "ielts": "Traditional test-takers",
+   "pte": "Tech-comfortable students needing fast results"
+  }
+ ],
+ "programs": [
+  {
+   "category": "PTE Test",
+   "title": "PTE Final Test August 2026",
+   "date": "May 22, 2026",
+   "image": "/images/ielts/PTE-preparation.webp"
+  },
+  {
+   "category": "IELTS Final Test - November 2026",
+   "title": "IELTS 2026 - Registration Now Open",
+   "date": "May 22, 2026",
+   "image": "/images/ielts/Fast-Track-to-Australia.webp"
+  },
+  {
+   "category": "IELTS Test",
+   "title": "IELTS Final Test September 2026",
+   "date": "May 22, 2026",
+   "image": "/images/ielts/IELTS-preparation.webp"
+  }
+ ],
+ "registerImage": "/images/heroes/register.webp",
+ "branches": [
+  "Battaramulla",
+  "Panadura",
+  "Kandy",
+  "Brisbane",
+  "Melbourne",
+  "Perth"
+ ],
+ "courses": [
+  "IELTS Prep Course",
+  "PTE Academic Prep Course"
+ ],
+ "months": [
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December"
+ ]
+}

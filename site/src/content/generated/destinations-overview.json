@@ -1,0 +1,102 @@
+{
+ "heroImage": "/images/heroes/hero.webp",
+ "comparisonUpdated": "August 2026",
+ "comparison": [
+  {
+   "country": "Australia",
+   "advantage": "Onshore Local Office Support",
+   "areas": "Engineering, IT, Business, Health",
+   "intakes": "Feb / Jul / Nov",
+   "href": "/destinations/australia"
+  },
+  {
+   "country": "Canada",
+   "advantage": "Co-op Placement Options",
+   "areas": "Computer Science, Management, Biotech",
+   "intakes": "Jan / Sep",
+   "href": "/destinations/canada"
+  },
+  {
+   "country": "United Kingdom",
+   "advantage": "1-Year Master's Degrees",
+   "areas": "Finance, Law, Data Science",
+   "intakes": "Jan / Sep",
+   "href": "/destinations/united-kingdom"
+  },
+  {
+   "country": "Singapore",
+   "advantage": "Proximity & Global Hub",
+   "areas": "Logistics, Hospitality, IT",
+   "intakes": "Rolling",
+   "href": "/destinations/singapore"
+  },
+  {
+   "country": "Malaysia",
+   "advantage": "Cost-effective Twinning Programs",
+   "areas": "Business, Software Engineering",
+   "intakes": "Multiple",
+   "href": "/destinations/malaysia"
+  },
+  {
+   "country": "New Zealand",
+   "advantage": "Research & High Quality of Life",
+   "areas": "Environmental Science, Nursing",
+   "intakes": "Feb / Jul",
+   "href": "/destinations/new-zealand"
+  }
+ ],
+ "chooseSteps": [
+  {
+   "title": "Education Goals",
+   "text": "Choose a country offering programs that match your academic direction and long-term ambitions."
+  },
+  {
+   "title": "Budget Fit",
+   "text": "Select destinations where tuition, living costs, and financial requirements align with your budget."
+  },
+  {
+   "title": "Course Match",
+   "text": "Pick countries known for strong industry pathways and high-quality programs in your field."
+  },
+  {
+   "title": "Climate Comfort",
+   "text": "Consider weather conditions that suit your lifestyle, wellbeing, and preferred living environment."
+  },
+  {
+   "title": "Lifestyle Choice",
+   "text": "Choose a culture, pace, and environment that support your personal growth and daily comfort."
+  },
+  {
+   "title": "Career Plans",
+   "text": "Select destinations offering strong job prospects, post-study pathways, and industry demand."
+  }
+ ],
+ "faqs": [
+  {
+   "question": "Can Jeewa help me compare countries and make a final decision?",
+   "answer": "Yes. Jeewa provides personalised guidance based on your goals, budget, course interests, and future plans."
+  },
+  {
+   "question": "How do I know which country is right for my study goals?",
+   "answer": "We map your preferred courses, entry requirements and long-term plans against each destination so the shortlist is based on fit, not guesswork."
+  },
+  {
+   "question": "Does my budget affect which country I should choose?",
+   "answer": "Yes. Tuition, living costs and visa funds differ by country. We compare those numbers early so you only pursue destinations you can sustain."
+  },
+  {
+   "question": "Should climate and lifestyle matter when choosing a destination?",
+   "answer": "Yes. Comfort and wellbeing affect how well you settle and study, so climate, culture and daily life sit alongside the academic comparison."
+  },
+  {
+   "question": "How important are career opportunities when selecting a country?",
+   "answer": "They should weigh as heavily as the course. We look at post-study work rights, industry demand and onshore support before you decide."
+  }
+ ],
+ "helpServices": [
+  "Counselling",
+  "Visa Guidance",
+  "Admissions Support",
+  "Study Destination Advice"
+ ]
+}

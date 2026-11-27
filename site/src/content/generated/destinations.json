@@ -1,0 +1,1325 @@
+{
+ "aboutBody": "A better life comes with good choices, chances and change. Welcome to the route that opens more opportunities to make your future guaranteed. We at Jeewa Education roll out the red carpet with exceptional educational choices, along with the finest study destinations that would change your life leading to great success. In virtue of our legacy that marks 23 years with integrity, transparency and quality services. We have been able to establish the reputation as the most reliable Australian Education Consultancy in Sri Lanka. We have flown across many milestones in this vibrant journey of delivering only the best services to the students of our fellow country. We stand with professionalism in everything we do. Above all, our concern for students is to help them from the beginning till the end of their success. This is what makes us stand out. Jeewa is strongly equipped with all the essential services to support students; starting from airport pickups to part-time jobs up to graduation in order to cover every aspect of their life.",
+ "list": [
+  {
+   "slug": "australia",
+   "name": "Australia",
+   "heroTitle": "Study Australia",
+   "heroImage": "/images/dest-hero/australia-hero-5.webp",
+   "heroAlt": "Aerial view of Sydney Harbour, the Opera House, and the city skyline",
+   "aboutSubtitle": "Your Australian Journey Continues Here",
+   "overview": {
+    "title": "Why Study Australia?",
+    "body": "Studying in Australia becomes easier with Jeewa’s trusted onshore guarantees. We guide you through applications, requirements, and early settlement, ensuring every step is handled with care. Our commitment to student success helps you start strong, stay focused, and build a future filled with opportunity.",
+    "cards": [
+     {
+      "title": "Direct Entry after Studies",
+      "body": "Profile assessment, academic mapping, and course comparison.",
+      "icon": "compass",
+      "href": "#institutes"
+     },
+     {
+      "title": "Onshore Support",
+      "body": "Direct support from our offices in Brisbane, Melbourne, and Perth.",
+      "icon": "building",
+      "href": "/students-in-australia"
+     },
+     {
+      "title": "Diverse Options",
+      "body": "30+ top Australian universities and institutes",
+      "icon": "grid",
+      "href": "#institutes"
+     }
+    ]
+   },
+   "facts": [
+    {
+     "label": "Intakes",
+     "value": "February, July, November"
+    },
+    {
+     "label": "Duration",
+     "value": "+ 4 years"
+    },
+    {
+     "label": "Delivery",
+     "value": "Full-Time / On Campus"
+    },
+    {
+     "label": "Universities",
+     "value": "10+ World Ranked Universities"
+    }
+   ],
+   "requirements": [
+    {
+     "category": "Academic",
+     "items": [
+      {
+       "title": "UK/ Cambridge/ Sri Lankan GCE O-level",
+       "detail": "5 passes with grade C or above, including English and Mathematics."
+      },
+      {
+       "title": "Sri Lankan GCE A-level",
+       "detail": "Grade D in 2 subjects, including relevant subjects."
+      }
+     ]
+    },
+    {
+     "category": "English Proficiency",
+     "items": [
+      {
+       "title": "UK/ Cambridge/ Sri Lankan GCE O-level",
+       "detail": "Grade C or above in English."
+      },
+      {
+       "title": "IELTS",
+       "detail": "Overall band score of 5.5, with no band less than 5.0."
+      }
+     ]
+    }
+   ],
+   "scholarshipsBody": "There are many scholarships available to assist you financially with your studies in Australia. Our team can help you to find out the scholarships offered by various Australian Education providers, based on your academic merit.",
+   "institutes": [
+    {
+     "name": "The University of Sydney",
+     "provider": "CRICOS Provider Code: 00026A",
+     "href": "https://www.sydney.edu.au",
+     "image": "/images/logos/sydney-5.webp"
+    },
+    {
+     "name": "The University of Queensland",
+     "provider": "CRICOS Provider Code: 00025B",
+     "href": "https://study.uq.edu.au",
+     "image": "/images/logos/uq-5.webp"
+    },
+    {
+     "name": "University of Western Australia",
+     "provider": "CRICOS Provider Code: 00126G",
+     "href": "https://www.uwa.edu.au",
+     "image": "/images/logos/uwa-5.webp"
+    },
+    {
+     "name": "Adelaide University",
+     "provider": "CRICOS Provider Number 04249J",
+     "href": "https://adelaideuni.edu.au",
+     "image": "/images/logos/adelaide-5.webp"
+    },
+    {
+     "name": "University of Technology Sydney",
+     "provider": "CRICOS Provider Code: 00099F",
+     "href": "https://www.uts.edu.au/",
+     "image": "/images/logos/university-of-technology-sydney-5.webp"
+    },
+    {
+     "name": "RMIT University",
+     "provider": "CRICOS Provider Code: 00122A",
+     "href": "https://www.rmit.edu.au",
+     "image": "/images/logos/rmit-university-5.webp"
+    },
+    {
+     "name": "Macquarie University",
+     "provider": "CRICOS Provider Number 00002J",
+     "href": "https://www.mq.edu.au",
+     "image": "/images/logos/macquarie-university-5.webp"
+    },
+    {
+     "name": "Curtin University",
+     "provider": "CRICOS provider codes: 00301J",
+     "href": "https://www.curtin.edu.au",
+     "image": "/images/logos/curtin-university-5.webp"
+    },
+    {
+     "name": "University of Wollongong",
+     "provider": "CRICOS Provider Code: 00102E",
+     "href": "https://www.uow.edu.au",
+     "image": "/images/logos/university-of-wollongong-5.webp"
+    },
+    {
+     "name": "Deakin University",
+     "provider": "Deakin University CRICOS Provider Code: 00113B. TEQSA Provider ID PRV12124",
+     "href": "https://www.deakin.edu.au/",
+     "image": "/images/logos/deakin-university-5.webp"
+    },
+    {
+     "name": "Griffith University",
+     "provider": "CRICOS Provider Code: 00233E",
+     "href": "https://www.griffith.edu.au",
+     "image": "/images/logos/griffith-university-5.webp"
+    },
+    {
+     "name": "Queensland University of Technology",
+     "provider": "CRICOS Provider Code: 00025B",
+     "href": "https://www.qut.edu.au",
+     "image": "/images/logos/queensland-university-of-technology-5.webp"
+    },
+    {
+     "name": "La Trobe University, Melbourne",
+     "provider": "CRICOS Provider Code: 00115M (VIC)",
+     "href": "https://www.latrobe.edu.au",
+     "image": "/images/logos/la-trobe-university-melbourne-5.webp"
+    },
+    {
+     "name": "University of Newcastle",
+     "provider": "CRICOS Provider Code: 00109J",
+     "href": "https://www.newcastle.edu.au/",
+     "image": "/images/logos/university-of-newcastle-5.webp"
+    },
+    {
+     "name": "Swinburne University",
+     "provider": "CRICOS Provider Code: 00111D",
+     "href": "https://www.swinburne.edu.au",
+     "image": "/images/logos/swinburne-university-5.webp"
+    },
+    {
+     "name": "University of Tasmania",
+     "provider": "CRICOS Provider Code: 00586B",
+     "href": "https://www.utas.edu.au",
+     "image": "/images/logos/university-of-tasmania-5.webp"
+    },
+    {
+     "name": "Western Sydney University",
+     "provider": "CRICOS Provider Code: 00917K",
+     "href": "https://www.westernsydney.edu.au",
+     "image": "/images/logos/western-sydney-university-5.webp"
+    },
+    {
+     "name": "Flinders University",
+     "provider": "CRICOS Provider Code: 00114A",
+     "href": "https://www.flinders.edu.au/",
+     "image": "/images/logos/flinders-university-5.webp"
+    },
+    {
+     "name": "University of Southern Queensland",
+     "provider": "CRICOS Provider Code: QLD 00244B, NSW 02225M. TEQSA : PRV12081",
+     "href": "https://www.usq.edu.au",
+     "image": "/images/logos/university-of-southern-queensland-5.webp"
+    },
+    {
+     "name": "Murdoch University",
+     "provider": "CRICOS Provider Code: 00125J",
+     "href": "https://www.murdoch.edu.au",
+     "image": "/images/logos/murdoch-university-5.webp"
+    },
+    {
+     "name": "CQ University Australia",
+     "provider": "CRICOS Provider Code: 00219C",
+     "href": "https://www.cqu.edu.au",
+     "image": "/images/logos/cq-university-australia-5.webp"
+    },
+    {
+     "name": "James Cook University – Brisbane Campus",
+     "provider": "CRICOS Provider Code: 00117J",
+     "href": "https://www.jcu.edu.au",
+     "image": "/images/logos/james-cook-university-brisbane-campus-5.webp"
+    },
+    {
+     "name": "University of Canberra",
+     "provider": "CRICOS Provider Code: 00212K",
+     "href": "https://www.canberra.edu.au",
+     "image": "/images/logos/university-of-canberra-5.webp"
+    },
+    {
+     "name": "Bond University",
+     "provider": "CRICOS Provider Code: 00017B",
+     "href": "https://bond.edu.au",
+     "image": "/images/logos/bond-university-5.webp"
+    },
+    {
+     "name": "Edith Cowan University",
+     "provider": "CRICOS Provider Code: 00279B",
+     "href": "https://www.ecu.edu.au",
+     "image": "/images/logos/edith-cowan-university-5.webp"
+    },
+    {
+     "name": "Charles Darwin University",
+     "provider": "CRICOS Provider Code: 00300K",
+     "href": "https://www.cdu.edu.au/",
+     "image": "/images/logos/charles-darwin-university-5.webp"
+    },
+    {
+     "name": "Southern Cross University",
+     "provider": "CRICOS Provider Codes: 01241G",
+     "href": "https://www.scu.edu.au",
+     "image": "/images/logos/southern-cross-university-5.webp"
+    },
+    {
+     "name": "Victoria University",
+     "provider": "CRICOS Provider Codes: 00124K, 02475D",
+     "href": "https://www.vu.edu.au",
+     "image": "/images/logos/victoria-university-5.webp"
+    },
+    {
+     "name": "Australian Catholic University",
+     "provider": "CRICOS Provider Code: 00004G",
+     "href": "https://www.acu.edu.au",
+     "image": "/images/logos/australian-catholic-university-5.webp"
+    },
+    {
+     "name": "University of the Sunshine Coast",
+     "provider": "CRICOS Provider Code: 01595D",
+     "href": "https://www.usc.edu.au",
+     "image": "/images/logos/university-of-the-sunshine-coast-5.webp"
+    },
+    {
+     "name": "The University of Notre Dame Australia",
+     "provider": "CRICOS Provider Code: 01032F",
+     "href": "https://www.notredame.edu.au/",
+     "image": "/images/logos/the-university-of-notre-dame-australia-5.webp"
+    },
+    {
+     "name": "University of New England",
+     "provider": "CRICOS Provider Code: 00003G",
+     "href": "https://www.une.edu.au",
+     "image": "/images/logos/university-of-new-england-5.webp"
+    },
+    {
+     "name": "Federation University Australia",
+     "provider": "CRICOS Provider Code: 00103D",
+     "href": "https://www.federation.edu.au",
+     "image": "/images/logos/federation-university-australia-5.webp"
+    },
+    {
+     "name": "Torrens University Australia",
+     "provider": "CRICOS Provider Code: 03389E",
+     "href": "https://www.torrens.edu.au",
+     "image": "/images/logos/torrens-university-australia-5.webp"
+    },
+    {
+     "name": "Canterbury Institute of Management",
+     "provider": "CRICOS Provider Code: 03809A",
+     "href": "https://ciom.edu.au/",
+     "image": "/images/logos/canterbury-institute-of-management-5.webp"
+    },
+    {
+     "name": "Education Centre of Australia",
+     "provider": "CRICOS Provider Code: 02644C",
+     "href": "https://www.eca.edu.au",
+     "image": "/images/logos/education-centre-of-australia-5.webp"
+    },
+    {
+     "name": "Engineering Institute of Technology",
+     "provider": "CRICOS Provider Code: 03567C",
+     "href": "https://www.eit.edu.au/",
+     "image": "/images/logos/engineering-institute-of-technology-5.webp"
+    },
+    {
+     "name": "Excelsia University College",
+     "provider": "CRICOS Provider Code: 02664K",
+     "href": "https://www.excelsia.edu.au",
+     "image": "/images/logos/Untitled-200-x-200-px-2.webp"
+    },
+    {
+     "name": "IIBIT",
+     "provider": "CRICOS Provider Code: 00103D",
+     "href": "https://www.iibit.edu.au/",
+     "image": "/images/logos/iibit-5.webp"
+    },
+    {
+     "name": "Kaplan Business School",
+     "provider": "CRICOS provider codes: 02426B",
+     "href": "https://www.kbs.edu.au",
+     "image": "/images/logos/kaplan-business-school-5.webp"
+    },
+    {
+     "name": "Melbourne Institute of Technology",
+     "provider": "CRICOS Provider Codes: 00124K, 02475D",
+     "href": "https://www.mit.edu.au",
+     "image": "/images/logos/melbourne-institute-of-technology-5.webp"
+    },
+    {
+     "name": "SAE Institute",
+     "provider": "CRICOS Provider Code:00312F",
+     "href": "https://sae.edu.au/",
+     "image": "/images/logos/sae-institute-5.webp"
+    },
+    {
+     "name": "The Hotel School – Southern Cross University",
+     "provider": "CRICOS Provider Code: 01241G",
+     "href": "https://hotelschool.scu.edu.au/",
+     "image": "/images/logos/the-hotel-school-southern-cross-university-5.webp"
+    },
+    {
+     "name": "Box Hill Institute",
+     "provider": "CRICOS Provider Code: 02411J",
+     "href": "https://www.boxhill.edu.au",
+     "image": "/images/logos/box-hill-institute-5.webp"
+    },
+    {
+     "name": "Canberra Institute of Technology",
+     "provider": "CRICOS Provider Code: 00001K",
+     "href": "https://cit.edu.au/",
+     "image": "/images/logos/canberra-institute-of-technology-5.webp"
+    },
+    {
+     "name": "Chisholm Institute",
+     "provider": "CRICOS Provider Code: 00881F",
+     "href": "https://www.chisholm.edu.au",
+     "image": "/images/logos/chisholm-institute-5.webp"
+    },
+    {
+     "name": "Holmesglen",
+     "provider": "CRICOS Provider Code: 00012G",
+     "href": "https://www.holmesglen.edu.au/",
+     "image": "/images/logos/holmesglen-5.webp"
+    },
+    {
+     "name": "Kangan Institute",
+     "provider": "CRICOS Provider Code: 01218G",
+     "href": "https://www.kangan.edu.au",
+     "image": "/images/logos/kangan-institute-5.webp"
+    },
+    {
+     "name": "Melbourne Polytechnic",
+     "provider": "CRICOS Provider Code: 00724G",
+     "href": "https://www.melbournepolytechnic.edu.au",
+     "image": "/images/logos/melbourne-polytechnic-5.webp"
+    },
+    {
+     "name": "TAFE NSW",
+     "provider": "CRICOS Provider Number 00591E Higher Education Provider PRV12049",
+     "href": "https://www.tafensw.edu.au",
+     "image": "/images/logos/tafe-nsw-5.webp"
+    },
+    {
+     "name": "TAFE Queensland",
+     "provider": "CRICOS Provider Code: 03020E",
+     "href": "https://www.tafeqld.edu.au",
+     "image": "/images/logos/tafe-queensland-5.webp"
+    },
+    {
+     "name": "TAFE South Australia",
+     "provider": "CRICOS Provider Code: 00092B",
+     "href": "https://www.tafesa.edu.au",
+     "image": "/images/logos/tafe-south-australia-5.webp"
+    },
+    {
+     "name": "TAFE Western Australia",
+     "provider": "CRICOS Provider Code: 00020G",
+     "href": "https://www.tafeinternational.wa.edu.au",
+     "image": "/images/logos/tafe-western-australia-5.webp"
+    },
+    {
+     "name": "William Angliss Institute",
+     "provider": "CRICOS Provider Code: 01505M",
+     "href": "https://www.angliss.edu.au",
+     "image": "/images/logos/william-angliss-institute-5.webp"
+    },
+    {
+     "name": "Queensford College",
+     "provider": "CRICOS Provider Code: 00020G",
+     "href": "https://queensford.edu.au",
+     "image": "/images/logos/queensford-college-5.webp"
+    },
+    {
+     "name": "Curtin College",
+     "provider": "CRICOS Provider Code: 02042G",
+     "href": "https://www.curtincollege.edu.au/",
+     "image": "/images/logos/curtin-college-5.webp"
+    },
+    {
+     "name": "Deakin College",
+     "provider": "CRICOS Provider Code: 01590J",
+     "href": "https://www.deakincollege.edu.au/",
+     "image": "/images/logos/deakin-college-5.webp"
+    },
+    {
+     "name": "Eynesbury",
+     "provider": "CRICOS Provider Code: 00561M",
+     "href": "https://www.eynesbury.navitas.com",
+     "image": "/images/logos/eynesbury-5.webp"
+    },
+    {
+     "name": "Griffith College",
+     "provider": "CRICOS Provider Code: 01737F",
+     "href": "https://www.griffithcollege.edu.au/",
+     "image": "/images/logos/griffith-college-5.webp"
+    },
+    {
+     "name": "La Trobe College",
+     "provider": "CRICOS Provider Code: 03312D",
+     "href": "https://www.latrobemelbourne.edu.au",
+     "image": "/images/logos/la-trobe-college-5.webp"
+    },
+    {
+     "name": "Saibt",
+     "provider": "CRICOS Provider Code: 02193C",
+     "href": "https://www.saibt.sa.edu.au/",
+     "image": "/images/logos/saibt-5.webp"
+    },
+    {
+     "name": "UTS College",
+     "provider": "CRICOS Provider Code:00099F TEQSA: PRV12060",
+     "href": "https://www.uts.edu.au/study/international",
+     "image": "/images/logos/uts-college-5.webp"
+    },
+    {
+     "name": "Nawaloka College",
+     "provider": "",
+     "href": "https://nchs.edu.lk/",
+     "image": "/images/logos/Untitled-200-x-200-px-1.webp"
+    },
+    {
+     "name": "EduCo",
+     "provider": "",
+     "href": "https://educoglobal.com",
+     "image": "/images/logos/educo-5.webp"
+    },
+    {
+     "name": "Navitas",
+     "provider": "",
+     "href": "https://www.navitas.com",
+     "image": "/images/logos/navitas-5.webp"
+    },
+    {
+     "name": "UP Education",
+     "provider": "CRICOS Provider Code: 085469D",
+     "href": "https://www.up.education/",
+     "image": "/images/logos/up-education-5.webp"
+    }
+   ]
+  },
+  {
+   "slug": "new-zealand",
+   "name": "New Zealand",
+   "heroTitle": "Study New Zealand",
+   "heroImage": "/images/dest-hero/new-zealand-scaled.webp",
+   "heroAlt": "Landscape in New Zealand",
+   "aboutSubtitle": "Your New Zealand Journey Continues Here",
+   "overview": {
+    "title": "Why Study New Zealand?",
+    "body": "New Zealand offers high-quality teaching, a strong quality of life, and recognised strengths in environmental science and nursing. Jeewa compares programmes, intakes, and visa funds so the destination fits your goals.",
+    "cards": [
+     {
+      "title": "Research & Quality of Life",
+      "body": "Smaller campuses, outdoor living, and a supportive student environment.",
+      "icon": "compass",
+      "href": "#institutes"
+     },
+     {
+      "title": "Application Support",
+      "body": "Course comparison, offer tracking, and visa document guidance.",
+      "icon": "building",
+      "href": "/online-consultancy"
+     },
+     {
+      "title": "Diverse Options",
+      "body": "Environmental Science, Nursing and a range of university pathways.",
+      "icon": "grid",
+      "href": "#institutes"
+     }
+    ]
+   },
+   "facts": [
+    {
+     "label": "Intakes",
+     "value": "February, July"
+    },
+    {
+     "label": "Duration",
+     "value": "+ 3 years"
+    },
+    {
+     "label": "Delivery",
+     "value": "Full-Time / On Campus"
+    },
+    {
+     "label": "Universities",
+     "value": "World Ranked Universities"
+    }
+   ],
+   "requirements": [
+    {
+     "category": "Academic",
+     "items": [
+      {
+       "title": "UK/ Cambridge/ Sri Lankan GCE O-level",
+       "detail": "5 passes with grade C or above, including English and Mathematics."
+      },
+      {
+       "title": "Sri Lankan GCE A-level",
+       "detail": "Passes in relevant subjects for the chosen programme."
+      }
+     ]
+    },
+    {
+     "category": "English Proficiency",
+     "items": [
+      {
+       "title": "NCEA / GCE O-level English",
+       "detail": "Grade C or above in English."
+      },
+      {
+       "title": "IELTS",
+       "detail": "Overall band score of 6.0, with no band less than 5.5."
+      }
+     ]
+    }
+   ],
+   "scholarshipsBody": "There are many scholarships available to assist you financially with your studies in New Zealand. Our team can help you find awards offered by education providers, based on your academic merit.",
+   "institutes": [
+    {
+     "name": "Massey University",
+     "provider": "",
+     "href": "https://www.massey.ac.nz/",
+     "image": "/images/logos/massey-university.webp"
+    },
+    {
+     "name": "University of Canterbury",
+     "provider": "",
+     "href": "https://www.canterbury.ac.nz/",
+     "image": "/images/logos/university-of-canterbury.webp"
+    },
+    {
+     "name": "Media Design School",
+     "provider": "",
+     "href": "https://www.mediadesignschool.com/",
+     "image": "/images/logos/media-design-school.webp"
+    },
+    {
+     "name": "SAE Institute – Auckland Campus",
+     "provider": "",
+     "href": "http://www.auckland.sae.edu/",
+     "image": "/images/logos/sae-institute-auckland-campus.webp"
+    },
+    {
+     "name": "New Zealand Management Academies (NZMA)",
+     "provider": "",
+     "href": "https://www.nzma.ac.nz/",
+     "image": "/images/logos/new-zealand-management-academies-nzma.webp"
+    },
+    {
+     "name": "New Zealand Tertiary College (NZTC)",
+     "provider": "",
+     "href": "https://www.nztertiarycollege.ac.nz/",
+     "image": "/images/logos/new-zealand-tertiary-college-nztc.webp"
+    },
+    {
+     "name": "Yoobe College of Creative Innovation",
+     "provider": "",
+     "href": "https://studyinternational.com/university/yoobee-college-of-creative-innovation/",
+     "image": "/images/logos/yoobe-college-of-creative-innovation.webp"
+    },
+    {
+     "name": "Massey University College",
+     "provider": "",
+     "href": "https://college.massey.ac.nz/",
+     "image": "/images/logos/massey-university-college.webp"
+    },
+    {
+     "name": "UC International College",
+     "provider": "",
+     "href": "https://www.ucic.ac.nz/",
+     "image": "/images/logos/uc-international-college.webp"
+    },
+    {
+     "name": "University Of Waikato College",
+     "provider": "",
+     "href": "https://college.waikato.ac.nz/",
+     "image": "/images/logos/university-of-waikato-college.webp"
+    },
+    {
+     "name": "upGrad GSP",
+     "provider": "",
+     "href": "https://upgradgsp.com/",
+     "image": "/images/logos/Untitled-200-x-200-px.webp"
+    }
+   ]
+  },
+  {
+   "slug": "united-kingdom",
+   "name": "United Kingdom",
+   "heroTitle": "Study United Kingdom",
+   "heroImage": "/images/dest-hero/uk.webp",
+   "heroAlt": "Historic architecture in the United Kingdom",
+   "aboutSubtitle": "Your UK Journey Continues Here",
+   "overview": {
+    "title": "Why Study United Kingdom?",
+    "body": "The UK is known for one-year master’s degrees, globally recognised qualifications, and strong programmes in finance, law, and data science. Jeewa helps you compare universities, intakes, and visa timelines before you apply.",
+    "cards": [
+     {
+      "title": "1-Year Master's Degrees",
+      "body": "Complete a postgraduate qualification in as little as 12 months.",
+      "icon": "compass",
+      "href": "#institutes"
+     },
+     {
+      "title": "Application Support",
+      "body": "Personal statement, references, and CAS guidance from a dedicated counsellor.",
+      "icon": "building",
+      "href": "/online-consultancy"
+     },
+     {
+      "title": "Diverse Options",
+      "body": "Finance, Law, Data Science and a wide range of undergraduate pathways.",
+      "icon": "grid",
+      "href": "#institutes"
+     }
+    ]
+   },
+   "facts": [
+    {
+     "label": "Intakes",
+     "value": "January, September"
+    },
+    {
+     "label": "Duration",
+     "value": "1–3 years"
+    },
+    {
+     "label": "Delivery",
+     "value": "Full-Time / On Campus"
+    },
+    {
+     "label": "Universities",
+     "value": "World Ranked Universities"
+    }
+   ],
+   "requirements": [
+    {
+     "category": "Academic",
+     "items": [
+      {
+       "title": "GCSE / GCE O-level",
+       "detail": "5 passes with grade C / 4 or above, including English and Mathematics."
+      },
+      {
+       "title": "Sri Lankan GCE A-level",
+       "detail": "Passes in relevant subjects for the chosen programme."
+      }
+     ]
+    },
+    {
+     "category": "English Proficiency",
+     "items": [
+      {
+       "title": "GCSE / GCE O-level English",
+       "detail": "Grade C / 4 or above in English."
+      },
+      {
+       "title": "IELTS",
+       "detail": "Overall band score of 6.0, with no band less than 5.5."
+      }
+     ]
+    }
+   ],
+   "scholarshipsBody": "There are many scholarships available to assist you financially with your studies in the United Kingdom. Our team can help you find awards offered by UK education providers, based on your academic merit.",
+   "institutes": [
+    {
+     "name": "University of Leeds",
+     "provider": "",
+     "href": "https://www.leedsisc.com/",
+     "image": "/images/logos/11-1.webp"
+    },
+    {
+     "name": "University of Sheffield",
+     "provider": "",
+     "href": "https://usic.sheffield.ac.uk/",
+     "image": "/images/logos/15-1.webp"
+    },
+    {
+     "name": "University of Bath",
+     "provider": "",
+     "href": "https://www.bathisc.com/",
+     "image": "/images/logos/6-1.webp"
+    },
+    {
+     "name": "University of Liverpool",
+     "provider": "",
+     "href": "https://www.liverpool.ac.uk/",
+     "image": "/images/logos/university-of-liverpool.webp"
+    },
+    {
+     "name": "University of Strathclyde Glasgow",
+     "provider": "",
+     "href": "https://isc.strath.ac.uk/",
+     "image": "/images/logos/16-2.webp"
+    },
+    {
+     "name": "University of Surrey",
+     "provider": "",
+     "href": "https://isc.surrey.ac.uk/",
+     "image": "/images/logos/17-1.webp"
+    },
+    {
+     "name": "University of Aberdeen",
+     "provider": "",
+     "href": "https://www.aberdeen-isc.ac.uk/",
+     "image": "/images/logos/5-1.webp"
+    },
+    {
+     "name": "Brunel University London",
+     "provider": "",
+     "href": "https://www.brunel.ac.uk/",
+     "image": "/images/logos/brunel-university-london.webp"
+    },
+    {
+     "name": "Royal Holloway, University of London – Central London",
+     "provider": "",
+     "href": "https://www.rhulisc.com/",
+     "image": "/images/logos/13.webp"
+    },
+    {
+     "name": "University of Huddersfield",
+     "provider": "",
+     "href": "https://www.hud.ac.uk/",
+     "image": "/images/logos/9-1.webp"
+    },
+    {
+     "name": "Coventry University",
+     "provider": "",
+     "href": "https://www.coventry.ac.uk/london/",
+     "image": "/images/logos/coventry-university.webp"
+    },
+    {
+     "name": "Kingston University London – Penrhyn Road",
+     "provider": "",
+     "href": "https://www.kingstonisc.com/",
+     "image": "/images/logos/kingston-university-london-penrhyn-road.webp"
+    },
+    {
+     "name": "Bournemouth University – Lansdowne Campus",
+     "provider": "",
+     "href": "https://www.bournemouth.ac.uk/why-bu/facilities-campuses/lansdowne-campus",
+     "image": "/images/logos/bournemouth-university-lansdowne-campus.webp"
+    },
+    {
+     "name": "Middlesex University",
+     "provider": "",
+     "href": "https://www.mdx.ac.uk/",
+     "image": "/images/logos/middlesex-university.webp"
+    },
+    {
+     "name": "University of Greenwich",
+     "provider": "",
+     "href": "https://www.gre.ac.uk/",
+     "image": "/images/logos/university-of-greenwich.webp"
+    },
+    {
+     "name": "Glasgow Caledonian University – Glasgow",
+     "provider": "",
+     "href": "https://www.gcu.ac.uk/",
+     "image": "/images/logos/glasgow-caledonian-university-glasgow.webp"
+    },
+    {
+     "name": "University of Buckingham – London Campus",
+     "provider": "",
+     "href": "https://www.buckingham.ac.uk/london/",
+     "image": "/images/logos/university-of-buckingham-london-campus.webp"
+    },
+    {
+     "name": "University of Chichester – Bishop Otter",
+     "provider": "",
+     "href": "https://www.chi.ac.uk/about-us/how-to-find-us/bishop-otter-campus/",
+     "image": "/images/logos/university-of-chichester-bishop-otter.webp"
+    },
+    {
+     "name": "York Saint John University",
+     "provider": "",
+     "href": "https://www.yorksj.ac.uk/",
+     "image": "/images/logos/york-saint-john-university.webp"
+    },
+    {
+     "name": "Leeds Beckett University – Headingley Campus",
+     "provider": "",
+     "href": "https://isc.leedsbeckett.ac.uk/",
+     "image": "/images/logos/leeds-beckett-university-headingley-campus.webp"
+    },
+    {
+     "name": "Coventry University London",
+     "provider": "",
+     "href": "",
+     "image": "/images/logos/coventry-university-london.webp"
+    },
+    {
+     "name": "The University of Sheffield International College",
+     "provider": "",
+     "href": "https://usic.sheffield.ac.uk/",
+     "image": "/images/logos/the-university-of-sheffield-international-college.webp"
+    },
+    {
+     "name": "Lancaster University International Study Centre",
+     "provider": "",
+     "href": "https://www.lancaster-isc.com/en",
+     "image": "/images/logos/lancaster-university-international-study-centre.webp"
+    },
+    {
+     "name": "Durham University",
+     "provider": "",
+     "href": "https://www.durhamisc.com/",
+     "image": "/images/logos/8-1.webp"
+    },
+    {
+     "name": "Cardiff University (StudyGroup)",
+     "provider": "",
+     "href": "https://isc.cardiff.ac.uk/",
+     "image": "/images/logos/cardiff-university-studygroup.webp"
+    },
+    {
+     "name": "The College, Swansea University",
+     "provider": "",
+     "href": "https://www.swansea.ac.uk/the-college/?gad_source=1&gad_campaignid=23762986513&gbraid=0AAAAA92ugHOtsM40UFIRq77fNjnkiFT5K&gclid=Cj0KCQjwt9jVBhDXARIsAFSP-6eLbAm-YZ-T8nt80t35QoKbtBHJZVqsTcOn8Pl8vr0nMr0FVgq7hSwaApYwEALw_wcB",
+     "image": "/images/logos/the-college-swansea-university.webp"
+    },
+    {
+     "name": "Liverpool John Moores University International Study Centre",
+     "provider": "",
+     "href": "https://www.ljmuisc.com/",
+     "image": "/images/logos/liverpool-john-moores-university-international-study-centre.webp"
+    },
+    {
+     "name": "Anglia Ruskin University College – Cambridge",
+     "provider": "",
+     "href": "https://www.arucollege.com/",
+     "image": "/images/logos/anglia-ruskin-university-college-cambridge.webp"
+    },
+    {
+     "name": "upGrad GSP",
+     "provider": "",
+     "href": "https://upgradgsp.com/",
+     "image": "/images/logos/Untitled-200-x-200-px.webp"
+    },
+    {
+     "name": "Navitas",
+     "provider": "",
+     "href": "https://www.navitas.com/",
+     "image": "/images/logos/3-1.webp"
+    }
+   ]
+  },
+  {
+   "slug": "canada",
+   "name": "Canada",
+   "heroTitle": "Study Canada",
+   "heroImage": "/images/dest-hero/canada.webp",
+   "heroAlt": "Canadian landmark against the city skyline",
+   "aboutSubtitle": "Your Canadian Journey Continues Here",
+   "overview": {
+    "title": "Why Study Canada?",
+    "body": "Canada combines globally ranked universities with co-op placements and a clear post-study work pathway. Jeewa maps your profile to the right province, intake, and institution so applications, funds, and visas stay on track.",
+    "cards": [
+     {
+      "title": "Co-op Placement Options",
+      "body": "Courses with paid industry placements that build Canadian work experience.",
+      "icon": "compass",
+      "href": "#institutes"
+     },
+     {
+      "title": "Application Support",
+      "body": "Document checklists, SOP guidance, and offer tracking from first enquiry to visa.",
+      "icon": "building",
+      "href": "/online-consultancy"
+     },
+     {
+      "title": "Diverse Options",
+      "body": "Computer Science, Management, Biotech and more across colleges and universities.",
+      "icon": "grid",
+      "href": "#institutes"
+     }
+    ]
+   },
+   "facts": [
+    {
+     "label": "Intakes",
+     "value": "January, September"
+    },
+    {
+     "label": "Duration",
+     "value": "+ 4 years"
+    },
+    {
+     "label": "Delivery",
+     "value": "Full-Time / On Campus"
+    },
+    {
+     "label": "Universities",
+     "value": "World Ranked Universities"
+    }
+   ],
+   "requirements": [
+    {
+     "category": "Academic",
+     "items": [
+      {
+       "title": "UK/ Cambridge/ Sri Lankan GCE O-level",
+       "detail": "5 passes with grade C or above, including English and Mathematics."
+      },
+      {
+       "title": "Sri Lankan GCE A-level",
+       "detail": "Passes in relevant subjects for the chosen programme."
+      }
+     ]
+    },
+    {
+     "category": "English Proficiency",
+     "items": [
+      {
+       "title": "High school English",
+       "detail": "Grade C equivalent, or 60% in English."
+      },
+      {
+       "title": "IELTS",
+       "detail": "Overall band score of 6.0, with no band less than 5.5."
+      }
+     ]
+    }
+   ],
+   "scholarshipsBody": "There are many scholarships available to assist you financially with your studies in Canada. Our team can help you find awards offered by Canadian education providers, based on your academic merit.",
+   "institutes": [
+    {
+     "name": "Western University",
+     "provider": "",
+     "href": "https://www.uwo.ca",
+     "image": "/images/logos/western-university.webp"
+    },
+    {
+     "name": "University of Manitoba",
+     "provider": "",
+     "href": "https://umanitoba.ca/",
+     "image": "/images/logos/university-of-manitoba.webp"
+    },
+    {
+     "name": "University of New Brunswick",
+     "provider": "",
+     "href": "https://www.unb.ca/",
+     "image": "/images/logos/university-of-new-brunswick.webp"
+    },
+    {
+     "name": "Memorial University of Newfoundland (MUN)",
+     "provider": "",
+     "href": "https://www.mun.ca/",
+     "image": "/images/logos/memorial-university-of-newfoundland-mun.webp"
+    },
+    {
+     "name": "Trent University",
+     "provider": "",
+     "href": "https://www.trentu.ca",
+     "image": "/images/logos/trent-university.webp"
+    },
+    {
+     "name": "Brock University",
+     "provider": "",
+     "href": "https://brocku.ca/",
+     "image": "/images/logos/brock-university.webp"
+    },
+    {
+     "name": "University of Windsor",
+     "provider": "",
+     "href": "https://www.future.uwindsor.ca/?utm_source=Google&utm_medium=cpc&utm_campaign=HSM-UWindsor-ready-for-more-26-27&gad_source=1&",
+     "image": "/images/logos/university-of-windsor.webp"
+    },
+    {
+     "name": "Wilfrid Laurier University",
+     "provider": "",
+     "href": "https://www.wlu.ca/",
+     "image": "/images/logos/wilfrid-laurier-university.webp"
+    },
+    {
+     "name": "University of Lethbridge",
+     "provider": "",
+     "href": "https://www.ulethbridge.ca/",
+     "image": "/images/logos/university-of-lethbridge.webp"
+    },
+    {
+     "name": "Ontario Tech University",
+     "provider": "",
+     "href": "https://ontariotechu.ca/future/?utm_medium=digital-ad&utm_source=Google&utm_campaign=BFN-25-26&source=Google&campaign=BFN-25-26&converted_from_a_digital_ad=Yes&utm_term=ontario%20tech%20university&utm_campaign=OTech_LeadGen26-27_Search_15Aug26-31Jan27&utm_source=adwords&utm_medium=ppc&utm_id=24282299984&hsa_acc=5203452827&hsa_cam=24282299984&hsa_grp=208916021948&hsa_ad=825851738852&hsa_src=g&hsa_tgt=kwd-831360199589&hsa_kw=ontario%20tech%20university&hsa_mt=e&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=24282299984&gbraid=0AAAAADCDnRzfKBy6-TmzmU6g0Age5oSeQ&gclid=Cj0KCQjwt9jVBhDXARIsAFSP-6d9ODQZ-5ALkgU44JbV3zTyfXzzWP14iKP4NX5aw4QplWltoBvhlFMaAliSEALw_wcB",
+     "image": "/images/logos/ontario-tech-university.webp"
+    },
+    {
+     "name": "Thompson Rivers University",
+     "provider": "",
+     "href": "https://www.tru.ca/",
+     "image": "/images/logos/thompson-rivers-university.webp"
+    },
+    {
+     "name": "University of Northern British Columbia",
+     "provider": "",
+     "href": "https://www.chi.ac.uk/about-us/how-to-find-us/bishop-otter-campus/",
+     "image": "/images/logos/university-of-northern-british-columbia.webp"
+    },
+    {
+     "name": "Mount Allison University",
+     "provider": "",
+     "href": "https://mta.ca/",
+     "image": "/images/logos/mount-allison-university.webp"
+    },
+    {
+     "name": "Vancouver Island University",
+     "provider": "",
+     "href": "https://www.viu.ca/",
+     "image": "/images/logos/vancouver-island-university.webp"
+    },
+    {
+     "name": "Royal Roads University",
+     "provider": "",
+     "href": "https://www.royalroads.ca/",
+     "image": "/images/logos/royal-roads-university.webp"
+    },
+    {
+     "name": "University Canada West (UCW)",
+     "provider": "",
+     "href": "https://www.ucanwest.ca/",
+     "image": "/images/logos/university-canada-west-ucw.webp"
+    },
+    {
+     "name": "Algoma University",
+     "provider": "",
+     "href": "https://algomau.ca/about/our-campuses-overview/sault-ste-marie/?utm_source=google&utm_medium=paidsearch&utm_campaign=recruitmentcampaign2026-27&gad_source=1&gad_campaignid=24254746997&gbraid=0AAAABEfL0f0LzhTeaorxaX08gEAyu3qlr&gclid=Cj0KCQjwt9jVBhDXARIsAFSP-6e-unhu-vJJpOkfK9",
+     "image": "/images/logos/algoma-university.webp"
+    },
+    {
+     "name": "Concordia University of Edmonton",
+     "provider": "",
+     "href": "https://concordia.ab.ca/",
+     "image": "/images/logos/concordia-university-of-edmonton.webp"
+    },
+    {
+     "name": "Acsenda School of Management",
+     "provider": "",
+     "href": "https://www.acsenda.com",
+     "image": "/images/logos/acsenda-school-of-management.webp"
+    },
+    {
+     "name": "Arbutus College",
+     "provider": "",
+     "href": "https://arbutuscollege.com/",
+     "image": "/images/logos/arbutus-college.webp"
+    },
+    {
+     "name": "Fraser International College",
+     "provider": "",
+     "href": "https://www.fraseric.ca",
+     "image": "/images/logos/fraser-international-college.webp"
+    },
+    {
+     "name": "International College of Manitoba (ICM)",
+     "provider": "",
+     "href": "https://www.icmanitoba.ca",
+     "image": "/images/logos/international-college-of-manitoba-icm.webp"
+    },
+    {
+     "name": "King’s University College – Western University",
+     "provider": "",
+     "href": "https://www.kings.uwo.ca",
+     "image": "/images/logos/kings-university-college-western-university.webp"
+    },
+    {
+     "name": "Ryerson University International College",
+     "provider": "",
+     "href": "https://www.ryersonuic.ca",
+     "image": "/images/logos/ryerson-university-international-college.webp"
+    },
+    {
+     "name": "ApplyBoard",
+     "provider": "",
+     "href": "https://www.applyboard.com/",
+     "image": "/images/logos/4.webp"
+    }
+   ]
+  },
+  {
+   "slug": "malaysia",
+   "name": "Malaysia",
+   "heroTitle": "Study Malaysia",
+   "heroImage": "/images/dest-hero/malaysia.webp",
+   "heroAlt": "Landmark in Malaysia",
+   "aboutSubtitle": "Your Malaysian Journey Continues Here",
+   "overview": {
+    "title": "Why Study Malaysia?",
+    "body": "Malaysia is a cost-effective option with twinning programmes into Australia and the UK. Jeewa helps you weigh tuition, living costs, and transfer pathways against your long-term plans.",
+    "cards": [
+     {
+      "title": "Cost-effective Twinning",
+      "body": "Start in Malaysia and complete your degree with a partner campus overseas.",
+      "icon": "compass",
+      "href": "#institutes"
+     },
+     {
+      "title": "Application Support",
+      "body": "Programme matching, offer support, and a clear plan for the next transfer step.",
+      "icon": "building",
+      "href": "/online-consultancy"
+     },
+     {
+      "title": "Diverse Options",
+      "body": "Business, Software Engineering and a wide range of private university courses.",
+      "icon": "grid",
+      "href": "#institutes"
+     }
+    ]
+   },
+   "facts": [
+    {
+     "label": "Intakes",
+     "value": "Multiple"
+    },
+    {
+     "label": "Duration",
+     "value": "1–4 years"
+    },
+    {
+     "label": "Delivery",
+     "value": "Full-Time / On Campus"
+    },
+    {
+     "label": "Universities",
+     "value": "Twinning Campuses"
+    }
+   ],
+   "requirements": [
+    {
+     "category": "Academic",
+     "items": [
+      {
+       "title": "UK/ Cambridge/ Sri Lankan GCE O-level",
+       "detail": "5 passes with grade C or above, including English and Mathematics."
+      },
+      {
+       "title": "Sri Lankan GCE A-level",
+       "detail": "Passes in relevant subjects for the chosen programme."
+      }
+     ]
+    },
+    {
+     "category": "English Proficiency",
+     "items": [
+      {
+       "title": "SPM / GCE O-level English",
+       "detail": "Grade C or above in English."
+      },
+      {
+       "title": "IELTS",
+       "detail": "Overall band score of 5.5, with no band less than 5.0."
+      }
+     ]
+    }
+   ],
+   "scholarshipsBody": "There are many scholarships available to assist you financially with your studies in Malaysia. Our team can help you find awards offered by education providers, based on your academic merit.",
+   "institutes": [
+    {
+     "name": "Curtin University Malaysia",
+     "provider": "",
+     "href": "http://www.curtin.edu.my/",
+     "image": "/images/logos/curtin-university-malaysia.webp"
+    },
+    {
+     "name": "Swinburne University – Sarawak Campus",
+     "provider": "",
+     "href": "http://www.swinburne.edu.my/",
+     "image": "/images/logos/swinburne-university-sarawak-campus.webp"
+    },
+    {
+     "name": "UOW Malaysia",
+     "provider": "",
+     "href": "http://uowmkdu.edu.my/",
+     "image": "/images/logos/uow-malaysia.webp"
+    }
+   ]
+  },
+  {
+   "slug": "singapore",
+   "name": "Singapore",
+   "heroTitle": "Study Singapore",
+   "heroImage": "/images/dest-hero/singapore.webp",
+   "heroAlt": "Singapore skyline and waterfront",
+   "aboutSubtitle": "Your Singapore Journey Continues Here",
+   "overview": {
+    "title": "Why Study Singapore?",
+    "body": "Singapore is a global hub close to home, with strong programmes in logistics, hospitality, and IT. Jeewa helps you compare private and public providers, entry routes, and living costs before you commit.",
+    "cards": [
+     {
+      "title": "Proximity & Global Hub",
+      "body": "Study in Asia’s business capital with shorter travel from Sri Lanka.",
+      "icon": "compass",
+      "href": "#institutes"
+     },
+     {
+      "title": "Application Support",
+      "body": "Course matching, document prep, and clear next steps from a Jeewa counsellor.",
+      "icon": "building",
+      "href": "/online-consultancy"
+     },
+     {
+      "title": "Diverse Options",
+      "body": "Logistics, Hospitality, IT and twinning pathways into further study.",
+      "icon": "grid",
+      "href": "#institutes"
+     }
+    ]
+   },
+   "facts": [
+    {
+     "label": "Intakes",
+     "value": "Rolling"
+    },
+    {
+     "label": "Duration",
+     "value": "1–4 years"
+    },
+    {
+     "label": "Delivery",
+     "value": "Full-Time / On Campus"
+    },
+    {
+     "label": "Universities",
+     "value": "Global Hub Campuses"
+    }
+   ],
+   "requirements": [
+    {
+     "category": "Academic",
+     "items": [
+      {
+       "title": "UK/ Cambridge/ Sri Lankan GCE O-level",
+       "detail": "5 passes with grade C or above, including English and Mathematics."
+      },
+      {
+       "title": "Sri Lankan GCE A-level",
+       "detail": "Passes in relevant subjects for the chosen programme."
+      }
+     ]
+    },
+    {
+     "category": "English Proficiency",
+     "items": [
+      {
+       "title": "GCE O-level English",
+       "detail": "Grade C6 or above in English."
+      },
+      {
+       "title": "IELTS",
+       "detail": "Overall band score of 6.0."
+      }
+     ]
+    }
+   ],
+   "scholarshipsBody": "There are many scholarships available to assist you financially with your studies in Singapore. Our team can help you find awards offered by education providers, based on your academic merit.",
+   "institutes": [
+    {
+     "name": "Curtin University Singapore",
+     "provider": "",
+     "href": "https://curtin.edu.sg/",
+     "image": "/images/logos/curtin-university-singapore.webp"
+    },
+    {
+     "name": "James Cook University – Singapore",
+     "provider": "",
+     "href": "https://www.jcu.edu.sg/",
+     "image": "/images/logos/james-cook-university-singapore.webp"
+    },
+    {
+     "name": "The University of Newcastle (UoN) Singapore",
+     "provider": "",
+     "href": "https://newcastleaustralia.edu.sg/",
+     "image": "/images/logos/the-university-of-newcastle-uon-singapore.webp"
+    },
+    {
+     "name": "Navitas",
+     "provider": "",
+     "href": "https://www.navitas.com/",
+     "image": "/images/logos/3-1.webp"
+    }
+   ]
+  }
+ ]
+}
